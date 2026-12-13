@@ -1,0 +1,5 @@
+FORM V1 — Personal HYROX performance tracker
+
+Open index.html in a desktop browser to try the local version. Browser support for local-file storage varies; export backups. For iPhone installation, publish this entire folder to an HTTPS static host (for example GitHub Pages), open the hosted URL in Safari, then Share > Add to Home Screen. No server or paid API is required for this version. This package is not itself a hosted website. Do not put personal backups in a public hosting repository.
+
+Data stays in your browser storage, with JSON backup/restore and CSV export. It does not sync between devices or automatically import Garmin data. Copy the coaching report to your ChatGPT coaching conversation and request a Garmin review separately. Readiness rules are simple heuristics, not a validated medical or AI assessment. Program distances and race date are provisional; edit them in the app. Running and station sessions should be logged separately (running in km/minutes, stations in metres/seconds).
