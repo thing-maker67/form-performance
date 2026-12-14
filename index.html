@@ -1,10 +1,91 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101410"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="manifest.webmanifest"><title>FORM — HYROX performance</title><style>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101110"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="manifest.webmanifest"><title>FORM — HYROX performance</title><style>
 :root{color-scheme:dark;--bg:#101410;--panel:#1b221c;--line:#343e34;--lime:#d1fa82;--muted:#a1afa0}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f5f7f1;font:15px system-ui,-apple-system,sans-serif}main{max-width:760px;margin:auto;padding:24px 16px 110px}header{display:flex;align-items:center;justify-content:space-between;margin-bottom:25px}header b{font-size:26px;letter-spacing:-2px;color:var(--lime)}small,.muted{color:var(--muted)}h1{font-size:34px;line-height:1.07;letter-spacing:-1.5px;margin:10px 0 20px}h2{font-size:19px;margin:0 0 14px}h3{font-size:15px;margin:0 0 8px}.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:17px;margin:12px 0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.grid .card{margin:0}.metric{font-size:27px;font-weight:750;letter-spacing:-1px;margin:7px 0}.eyebrow{color:var(--lime);font-size:11px;letter-spacing:1.4px;font-weight:700;text-transform:uppercase}.row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}.row:last-child{border:0}button,input,select,textarea{font:inherit}button{cursor:pointer;border:0;border-radius:10px;padding:12px;background:var(--lime);color:#142014;font-weight:700}button.secondary{background:#303a30;color:#eee}button.danger{background:#492a2a;color:#ffc5c5}button.full{width:100%;margin-top:10px}input,select,textarea{width:100%;min-width:0;background:#111811;color:#fff;border:1px solid #455145;border-radius:9px;padding:11px;margin:5px 0 12px;font-size:16px}label{display:block;color:var(--muted);font-size:12px}nav{position:fixed;bottom:0;left:0;right:0;background:#161c16f5;border-top:1px solid var(--line);display:flex;justify-content:center;padding:8px 4px max(10px,env(safe-area-inset-bottom));z-index:3}nav button{background:none;color:var(--muted);border-radius:8px;font-size:11px;flex:1;max-width:140px;padding:9px 3px}nav button.active{color:var(--lime);background:#273321}nav span{display:block;font-size:21px;margin-bottom:3px}.bar{height:7px;background:#354035;border-radius:8px;overflow:hidden;margin:10px 0}.bar i{display:block;height:100%;background:var(--lime)}.chip{color:var(--lime);background:#303d25;border-radius:20px;padding:4px 9px;font-size:11px}p{line-height:1.55;margin:8px 0}details summary{cursor:pointer;padding:8px 0;font-weight:650}.tabs{display:flex;gap:7px;flex-wrap:wrap}.tabs button{flex:1}.notice{border-left:3px solid var(--lime);padding-left:12px}.smallbtn{padding:7px 10px;font-size:12px}.chart{display:flex;align-items:flex-end;height:100px;gap:6px}.chart div{flex:1;background:var(--lime);border-radius:4px 4px 0 0;min-height:2px}a{color:var(--lime)}@media(min-width:650px){main{padding-top:36px}.grid{gap:14px}}
 
 /* FORM 1.1 — industrial interface; original palette retained */
 :root{--technical:ui-monospace,SFMono-Regular,Menlo,monospace}body{font-size:14px;line-height:1.45}main{padding:calc(20px + env(safe-area-inset-top,0px)) 16px calc(100px + env(safe-area-inset-bottom,0px));overflow:hidden}header{padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:26px}header b{font-size:30px;font-weight:850;letter-spacing:-2px}header small,.eyebrow,label,.metric+small{font-family:var(--technical);font-size:10px;letter-spacing:.045em}header small{text-align:right}h1{font-size:clamp(30px,8vw,42px);font-weight:800;letter-spacing:-.065em;margin:6px 0 20px;line-height:1.04}h2{font-size:17px;letter-spacing:-.025em;font-weight:700;margin-bottom:12px}h3{font-size:16px;letter-spacing:-.02em}.card{border-radius:3px;padding:14px;margin:10px 0;min-width:0;position:relative}.grid{gap:8px}.metric{font-size:clamp(23px,6.5vw,34px);font-weight:800;letter-spacing:-.055em;font-variant-numeric:tabular-nums;line-height:1.12;overflow-wrap:anywhere;margin:9px 0}.grid .card>small:first-child{text-transform:uppercase;font-family:var(--technical);font-size:10px;letter-spacing:.02em}.eyebrow{font-weight:600;letter-spacing:.09em}p{line-height:1.48;margin:7px 0;color:inherit}small,.muted{font-size:12px}.row{padding:12px 0;min-width:0}.row>*{min-width:0;overflow-wrap:anywhere}.row>small:last-child{text-align:right}button{border-radius:3px;min-height:44px;font-size:13px;letter-spacing:.015em}input,select,textarea{display:block;max-width:100%;width:100%;border-radius:3px;min-height:44px;margin:6px 0 14px;padding:10px;font-size:16px}input[type=date]{appearance:none;-webkit-appearance:none;min-width:0;text-align:left}input[type=date]::-webkit-date-and-time-value{text-align:left}label{min-width:0;text-transform:uppercase}textarea{min-height:76px}nav{background:#161c16;border-top:1px solid var(--line);padding:7px 4px max(8px,env(safe-area-inset-bottom));gap:2px}nav button{border-radius:4px;font-size:10px;letter-spacing:.015em;min-width:0;padding:8px 2px}nav span{font-size:22px;line-height:1.15;margin-bottom:5px}.bar,.chart div{border-radius:0}.chip{border-radius:2px}.tabs{gap:4px;flex-wrap:nowrap}.tabs button{padding:10px 4px;min-width:0;font-size:12px}.chart{height:90px;gap:4px;background:repeating-linear-gradient(to top,transparent 0,transparent 29px,var(--line) 30px)}details{border-top:1px solid var(--line);margin-top:12px}details summary{font-size:12px;min-height:44px;padding:13px 0}.session-table{width:100%;border-collapse:collapse;font-size:13px}.session-table td{padding:9px 0;border-bottom:1px solid var(--line);vertical-align:top}.session-table td:last-child{text-align:right;color:var(--muted);font-family:var(--technical);font-size:11px;padding-left:8px}.session-table tr:last-child td{border:0}.setline{display:grid;grid-template-columns:30px 1fr 1fr 1fr 44px;gap:5px;align-items:center}.setline input{margin:4px 0;font-size:16px;padding:5px}.setline button{padding:5px}.setline small{font-family:var(--technical);font-size:10px}.setline input[type=checkbox]{width:22px;height:22px;min-height:0;accent-color:var(--lime);margin:auto}.session-label{font:11px var(--technical);color:var(--muted);letter-spacing:.06em;text-transform:uppercase}.session-divider{border-top:1px solid var(--line);margin:12px 0;padding-top:12px}.day-title{font-family:var(--technical);font-size:13px;letter-spacing:.03em;text-transform:uppercase}.smallbtn{min-height:36px}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
-</style></head><body><main><header><b>FORM.</b><small>HYBRID PERFORMANCE / 1.3</small></header><section id="screen"></section></main><nav id="nav"></nav><script>
-const $=id=>document.getElementById(id), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const localDate=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`,today=()=>localDate(new Date()),start='2026-12-14';let data;try{data=JSON.parse(localStorage.getItem('form-v1'))}catch{};data=data&&Array.isArray(data.logs)&&Array.isArray(data.recovery)?data:{logs:[],recovery:[],profile:{race:'',division:'Unconfirmed',maxhr:'',vo2:'',target:47},edits:{}};data.edits??={};let page='Today',kind='Run',week=0,selectedDay=0,planOpen=new Map();const save=()=>{try{localStorage.setItem('form-v1',JSON.stringify(data));return true}catch(e){alert('Storage unavailable or full. Export a backup before closing.');return false}};const dateAt=n=>{let d=new Date(start+'T12:00:00');d.setDate(d.getDate()+n);return localDate(d)};const weekNow=()=>Math.max(0,Math.floor((new Date(today()+'T12:00:00')-new Date(start+'T12:00:00'))/604800000));week=Math.min(18,weekNow());const days=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];const volumes=[47,48,50,40,50,52,55,44,54,56,60,48,54,58,60,48,52,36,18];const intervals=['4 × 3 min','4 × 4 min','5 × 3 min','3 × 3 min','5 × 4 min','6 × 3 min','5 × 4 min','5K assessment'];const stationNames=['SkiErg','Sled push','Sled pull','Burpee broad jumps','RowErg','Farmers carry','Sandbag lunges','Wall balls'];const lifts=['Back squat','Front squat','Dumbbell bench press','Romanian deadlift','Conventional deadlift','Bench press','Weighted pull-ups','Chest-supported row','Seated calf raise','Standing calf raise','Bulgarian split squat','Push press','Pogo jumps','Pallof press'];
+/* FORM 2.0 · Carbon instrument */
+:root{--bg:#101110;--ink:#F1F1ED;--lime:#C6ED91;--panel:#191b18;--line:#34382f;--muted:#a9afa3;--technical:inherit}
+body{background:var(--bg);color:var(--ink);font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;line-height:1.45;font-variant-numeric:tabular-nums}
+main{max-width:700px;padding:calc(14px + env(safe-area-inset-top,0px)) clamp(17px,4.5vw,30px) calc(100px + env(safe-area-inset-bottom,0px));overflow:clip}
+header{margin-bottom:27px;padding-bottom:14px;align-items:baseline}header b{font-size:31px;color:var(--ink);font-weight:400;letter-spacing:-.075em}header small,.eyebrow,label,.metric+small{font-family:inherit}header small{font-size:10px;letter-spacing:.11em}
+h1{font-weight:300;font-size:clamp(39px,12vw,67px);letter-spacing:-.059em;line-height:1;margin:0 0 19px}h2{font-size:20px;font-weight:400;letter-spacing:-.035em;margin:0 0 12px}h3,b,strong{font-weight:400}h3{font-size:17px}p{line-height:1.5}small,.muted{color:var(--muted)}.eyebrow{font-weight:400;font-size:10px;letter-spacing:.12em;margin:0 0 8px;color:var(--muted)}
+.card{background:transparent;border:0;border-top:1px solid var(--line);border-radius:0;padding:18px 0;margin:5px 0 14px}.grid{column-gap:14px;row-gap:8px}.grid .card{padding:13px 0}.card .grid .card{border:0}.metric{font-size:clamp(24px,7vw,41px);font-weight:300;letter-spacing:-.06em;margin:5px 0}.grid .card>small:first-child, .session-label,.day-title,.session-table td:last-child,.setline small{font-family:inherit}.day-title{text-transform:none;font-size:16px;letter-spacing:0}
+button{min-height:44px;border-radius:8px;background:var(--lime);color:#11160d;font-weight:400;font-size:14px;padding-inline:13px;touch-action:manipulation}button.secondary{background:var(--panel);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}button:disabled{opacity:.45;cursor:not-allowed}.smallbtn{min-height:44px}button.danger{background:#2b1c1b;color:#f5b6b2}
+input,select,textarea{border-radius:8px;background:var(--panel);color:var(--ink);border-color:var(--line);font-size:16px}label{font-size:11px;letter-spacing:.045em}.tabs{gap:6px}.tabs button{font-size:13px}textarea{min-height:60px}details summary{font-weight:400;font-size:13px}
+nav{background:var(--bg);padding:4px max(4px,env(safe-area-inset-left,0px)) max(4px,env(safe-area-inset-bottom));gap:0}nav button{font-size:11px;min-height:56px;margin:0;max-width:140px}nav span{font-size:23px;margin:0;line-height:1.08}nav button.active{color:var(--lime);background:none}nav button.active::after{content:'';display:block;width:12px;height:2px;background:var(--lime);margin:4px auto 0}nav button:not(.active)::after{content:'';display:block;height:2px;margin-top:4px}
+.bar{height:3px;background:var(--line)}.chip{background:var(--panel);border-radius:8px} .chart{background:repeating-linear-gradient(to top,transparent 0,transparent 29px,var(--line) 30px)}.chart div{border-radius:2px 2px 0 0;min-height:0}.session-divider{margin-top:14px}
+.v2-head{margin-bottom:22px}.v2-ring-row{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:clamp(12px,5vw,35px);margin:12px 0 22px}.v2-ring{width:clamp(83px,24vw,124px);aspect-ratio:1}.v2-ring circle{fill:none;stroke:var(--line);stroke-width:2.2}.v2-ring circle+circle{stroke:var(--lime);stroke-linecap:round;transform:rotate(-90deg);transform-origin:center}.v2-reading{font-size:clamp(28px,9vw,51px);font-weight:300;letter-spacing:-.055em;line-height:1;display:block;margin:5px 0 8px}.v2-week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;text-align:center}.v2-week .v2-daybar{height:54px;border-bottom:1px solid var(--line);display:flex;align-items:end;justify-content:center;margin-bottom:6px;background:repeating-linear-gradient(to top,transparent 0,transparent 17px,var(--line) 18px)}.v2-daybar i{display:block;width:min(62%,32px);background:var(--lime);border-radius:2px 2px 0 0}.v2-week a{color:var(--ink);display:grid;align-content:center;min-height:47px;border:1px solid var(--line);border-radius:8px;text-decoration:none;line-height:1.25}.v2-week a[aria-current=date]{border-color:var(--lime);color:var(--lime)}.v2-bookmark{scroll-margin-top:14px}.v2-readings{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:16px 0}.v2-readings div{border-left:1px solid var(--line);padding-left:8px;min-width:0}.v2-readings span{font-size:clamp(17px,5.4vw,26px);display:block;letter-spacing:-.04em}.v2-today-session .metric{color:var(--lime)}.v2-coach-compose{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:end}.v2-coach-compose input{margin:4px 0 0}.v2-prompt{display:block;text-align:left;width:100%;background:none;color:var(--ink);border-radius:0;border-bottom:1px solid var(--line)}[aria-current=page]{font-weight:400}
+@media(min-width:640px){main{padding-top:30px}.v2-week{gap:11px}.v2-week .v2-daybar{height:76px}}
+@media(max-width:355px){main{padding-inline:13px}nav button{font-size:10px}.tabs button{font-size:12px}}
+[hidden]{display:none!important}
+.v2-section-head{display:flex;align-items:center;justify-content:space-between;gap:7px}.v2-section-head h2{margin:0}.v2-section-head button{white-space:nowrap;font-size:12px;padding-inline:9px}
+
+/* Scoped FORM V2 workout layout */
+.workout-v2-shell{--workout-surface:var(--panel,#1c1d1b);border-top:1px solid var(--line);margin:20px 0 32px;min-width:0}
+.workout-v2-heading,.workout-v2-progress{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.workout-v2-heading{padding-top:20px}.workout-v2-heading h2{font-weight:400;font-size:clamp(22px,6vw,30px);margin:2px 0 0;letter-spacing:-.035em}
+.workout-v2-heading button{min-width:78px}.workout-v2-heading button[aria-pressed=true]{color:var(--lime);border-color:var(--lime)}
+.workout-v2-kicker,.workout-v2-progress small{color:var(--muted);font-size:11px;letter-spacing:.075em;margin:0}
+.workout-v2-progress{margin-top:16px}.workout-v2-shell progress{width:100%;height:3px;display:block;margin:10px 0 20px;border:none;background:var(--line);color:var(--lime)}
+.workout-v2-shell progress::-webkit-progress-bar{background:var(--line)}.workout-v2-shell progress::-webkit-progress-value{background:var(--lime)}.workout-v2-shell progress::-moz-progress-bar{background:var(--lime)}
+.workout-v2-exercise{border-top:1px solid var(--line);padding:18px 0 20px;min-width:0}.workout-v2-exercise h3{font-size:21px;font-weight:400;margin:4px 0;letter-spacing:-.02em}
+.workout-v2-prescription,.workout-v2-previous{color:var(--muted);font-size:13px;overflow-wrap:anywhere}.workout-v2-previous span{color:var(--ink,#F1F1ED);margin-right:6px}
+.workout-v2-history{margin:7px 0 9px}.workout-v2-history summary{color:var(--muted);cursor:pointer}.workout-v2-history-row{display:grid;grid-template-columns:86px minmax(0,1fr);gap:8px;border-bottom:1px solid var(--line);padding:7px 0;font-size:12px;overflow-wrap:anywhere}
+.workout-v2-grid{display:grid;grid-template-columns:minmax(23px,.4fr) minmax(58px,1.3fr) minmax(42px,1fr) minmax(42px,.8fr) 44px;align-items:center;gap:5px;text-align:center;font-variant-numeric:tabular-nums;font-size:11px;color:var(--muted)}
+.workout-v2-row{min-height:52px;border-bottom:1px solid var(--line)}.workout-v2-row.is-done{box-shadow:inset 2px 0 var(--lime)}
+.workout-v2-row>input{min-width:0;width:100%;height:44px;margin:0;padding:5px;text-align:center;font-size:16px;border-radius:8px;appearance:textfield;-moz-appearance:textfield}
+.workout-v2-row input::-webkit-inner-spin-button,.workout-v2-row input::-webkit-outer-spin-button{appearance:none;margin:0}
+.workout-v2-check{width:44px;height:44px;margin:0;display:grid;place-items:center;position:relative;cursor:pointer}
+.workout-v2-check input[type=checkbox]{appearance:none;position:absolute;opacity:0;inset:0;margin:0;width:100%;height:100%;z-index:1;cursor:pointer}
+.workout-v2-check span{display:grid;place-items:center;width:29px;height:29px;border:1px solid var(--line);border-radius:8px;color:var(--muted);font-size:15px}
+.workout-v2-check input:checked+span{color:var(--bg);background:var(--lime);border-color:var(--lime)}
+.workout-v2-check input:focus-visible+span{outline:2px solid var(--lime);outline-offset:2px}
+.workout-v2-actions,.workout-v2-rest{display:grid;grid-template-columns:1fr 1fr;align-items:end;gap:8px}
+.workout-v2-add{margin-top:9px}.workout-v2-finish{border-top:1px solid var(--line);padding-top:16px;margin:10px 0}.workout-v2-rest select{margin:3px 0 0}
+.workout-v2-rest #restClock{grid-column:1/-1;color:var(--lime);font:400 15px system-ui;font-variant-numeric:tabular-nums;min-height:21px;text-align:right}
+.workout-v2-auto{min-height:44px;display:flex;align-items:center;gap:7px;text-transform:none;cursor:pointer}.workout-v2-auto input[type=checkbox]{display:inline-block;width:20px;height:20px;min-height:0;margin:0;accent-color:var(--lime)}
+
+.workout-v2-rest-indicator{position:fixed;right:max(14px,calc((100vw - 730px)/2));bottom:calc(70px + env(safe-area-inset-bottom,0px));z-index:3;background:var(--bg);color:var(--lime);box-shadow:0 3px 15px #0007;font-variant-numeric:tabular-nums;border-color:var(--lime);min-height:44px}
+.workout-v2-rest-indicator[hidden]{display:none}
+
+/* FORM 2.0 Progress components. No remote assets. */
+#p2-module{margin:20px 0 24px;font-variant-numeric:tabular-nums;}
+#p2-module .p2-tabs{display:flex;gap:2px;margin:10px 0;padding:3px;border:1px solid var(--line,#343634);border-radius:8px;}
+#p2-module .p2-tab{flex:1;min-width:0;min-height:44px;margin:0;padding:4px 6px;border:1px solid transparent;border-radius:8px;background:transparent;color:var(--muted,#b1b4ab);font-weight:400}
+#p2-module .p2-tab[aria-pressed=true]{border-color:var(--line,#343634);color:var(--ink,#f1f1ed);background:color-mix(in srgb,var(--ink,#f1f1ed) 8%,var(--bg,#101110));}
+#p2-module .p2-range{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;text-align:center;margin:17px 0;font-size:.8rem;gap:6px;}
+#p2-module .p2-range button{padding:0;min-height:44px;min-width:44px;margin:0;font-size:1.15rem}
+#p2-module .p2-instrument{border-top:1px solid var(--line,#343634);padding:18px 0 14px}
+#p2-module .p2-instrument h2{margin:0 0 8px;font-weight:400}
+#p2-module .p2-kpi{font-size:clamp(1.55rem,7vw,2.7rem);line-height:1.1;letter-spacing:-0.04em;font-weight:300;margin:6px 0;}
+#p2-module .p2-kpi small{white-space:nowrap;letter-spacing:0;font-size:.4em;}
+#p2-module .p2-chart{display:block;width:100%;height:auto;color:var(--lime,#c6ed91)}
+#p2-module .p2-chart text{fill:var(--muted,#b1b4ab);font:400 11px -apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;}
+#p2-module .p2-grid{stroke:var(--line,#343634);stroke-width:1}
+#p2-module .p2-chart-data{margin-top:7px}
+#p2-module .p2-chart-data summary{min-height:44px;display:flex;align-items:center;gap:.35em}
+#p2-module .p2-chart-data summary::before{content:'+';}
+#p2-module .p2-chart-data[open] summary::before{content:'−';}
+#p2-module .p2-radar{max-width:450px;margin-inline:auto}
+#p2-module .p2-key{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;font-size:.75rem}
+#p2-module .p2-radar-current{color:var(--lime,#c6ed91);}
+#p2-module .p2-radar-baseline{color:var(--ink,#f1f1ed);}
+#p2-module .p2-radar-target{color:var(--muted,#b1b4ab);}
+#p2-module .p2-radar-target path{stroke-dasharray:4 3}
+#p2-module .p2-note{font-size:.79rem;}
+#p2-module .p2-table{border-collapse:collapse;table-layout:fixed;width:100%;font-variant-numeric:tabular-nums;font-size:clamp(.7rem,3.2vw,.9rem);}
+#p2-module .p2-table th,#p2-module .p2-table td{border-bottom:1px solid var(--line,#343634);padding:9px 3px;text-align:right;overflow-wrap:anywhere;}
+#p2-module .p2-table th{font-weight:400;}
+#p2-module .p2-table th:first-child{width:40%;text-align:left;padding-left:0;}
+#p2-module .p2-table thead th{color:var(--muted,#b1b4ab);}
+#p2-module .p2-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 12px;}
+#p2-module input,#p2-module select{max-width:100%;font-size:16px;min-height:44px;}
+#p2-module .p2-fields label{min-width:0;}
+#p2-module button:focus-visible,#p2-module summary:focus-visible{outline:2px solid var(--lime,#c6ed91);outline-offset:2px}
+#p2-module .p2-announcement:empty{margin:0}
+
+</style></head><body><main><header><b>form.</b><small>HYBRID PERFORMANCE / 2.0</small></header><section id="screen"></section></main><nav id="nav"></nav><script>
+const $=id=>document.getElementById(id), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const localDate=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`,today=()=>localDate(new Date()),start='2026-12-14';let data;try{data=JSON.parse(localStorage.getItem('form-v1'))}catch{};data=data&&Array.isArray(data.logs)&&Array.isArray(data.recovery)?data:{logs:[],recovery:[],profile:{race:'',division:'Unconfirmed',maxhr:'',vo2:'',target:47},edits:{}};data.edits??={};let page='Today',kind='Run',week=0,selectedDay=0,planOpen=new Map();const save=()=>{try{localStorage.setItem('form-v1',JSON.stringify(data));return true}catch(e){alert('Storage unavailable or full. Export a backup before closing.');return false}};const dateAt=n=>{let d=new Date(start+'T12:00:00');d.setDate(d.getDate()+n);return localDate(d)};const weekNow=()=>Math.max(0,Math.floor((Date.parse(today())-Date.parse(start))/604800000));week=Math.min(18,weekNow());const days=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];const volumes=[47,48,50,40,50,52,55,44,54,56,60,48,54,58,60,48,52,36,18];const intervals=['4 × 3 min','4 × 4 min','5 × 3 min','3 × 3 min','5 × 4 min','6 × 3 min','5 × 4 min','5K assessment'];const stationNames=['SkiErg','Sled push','Sled pull','Burpee broad jumps','RowErg','Farmers carry','Sandbag lunges','Wall balls'];const lifts=['Back squat','Front squat','Dumbbell bench press','Romanian deadlift','Conventional deadlift','Bench press','Weighted pull-ups','Chest-supported row','Seated calf raise','Standing calf raise','Bulgarian split squat','Push press','Pogo jumps','Pallof press'];
 function plan(w){let total=w===0?Number(data.profile.target)||47:volumes[w]||40;let a=[6,8,8,10,0,5,10].map(x=>Math.round(x*total/47));a[6]+=total-a.reduce((s,x)=>s+x,0);let del=w%4===3||w>=17,sim=w%2===0&&w>0; // Sunday rotation below
 sim=w%4===2||w>=12&&w<17;let names=['Easy recovery','VO₂ max intervals','Easy aerobic','Aerobic endurance','Complete rest','Easy + strides',del?'Controlled aerobic / assessment':sim?'HYROX simulation':w%4===1?'VO₂ max or threshold':'Threshold endurance'];let pm=['Full Body A + easy SkiErg','Rest','Full Body B + wall balls','SkiErg + RowErg','Rest','Optional light station technique','Recovery'];let detail=['Conversational RPE 3–4; 5:30–6:10/km provisional. Monday AM optional.','10–15 min warm-up; '+(w<8?intervals[w]:'4 × 3–4 min')+' at controlled RPE 8–9; 2–3 min jog; cool down. Starting 8.3–8.5 mph if appropriate.','Easy RPE 3–4; no pace chasing.','Conversational effort. Ergs easy if Sunday is hard.','No prescribed training.','4–6 relaxed 15–20 s strides; skip extra station work before hard Sunday.',''+(sim?'4–6 × 1 km with rotating stations; count warm-up and cool-down in distance.':del?'Keep effort easy; optional single submax benchmark.':'Controlled threshold 3 × 1.5–2 km, or second VO₂ session only after recovery review.')];if(w===0){names[6]='HYROX assessment / controlled threshold';detail[6]='Choose one quality session: controlled 4 × 1 km compromised with selected stations OR threshold. Do not max-test all stations.'}return days.map((d,i)=>({...{d,date:dateAt(w*7+i),km:a[i],am:names[i],pm:pm[i],detail:detail[i]},...(data.edits[dateAt(w*7+i)]||{})}))}
 function weekLogs(w=weekNow()){return data.logs.filter(l=>l.date>=dateAt(w*7)&&l.date<=dateAt(w*7+6))}function runKm(ls){return ls.filter(l=>l.kind==='Run').reduce((s,l)=>s+Number(l.distance||0),0)}function fmt(n){return Number(n).toFixed(1).replace(/\.0$/,'')}function pace(k,m){if(!(k>0&&m>0))return '—';let s=Math.round(m*60/k);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')+'/km'}function latestRec(){return recs().at(-1)}function readiness(r){
@@ -25,7 +106,7 @@ function weekLogs(w=weekNow()){return data.logs.filter(l=>l.date>=dateAt(w*7)&&l
  if(sleep===null&&score===null&&n(r.fatigue)===null&&n(r.pain)===null&&(hrv===null||variation===null)&&(hr===null||rest===null))return ['Unassessed','Not enough recovery evidence. Keep the plan unchanged and use your warm-up and symptoms to decide.'];
  return ['Green','Train as planned if you feel well. This does not override symptoms or change your plan.'];
 }
-const card=(title,body)=>`<div class="card"><h2>${title}</h2>${body}</div>`,metric=(l,v,s='')=>`<div class="card"><small>${l}</small><div class="metric">${v}</div><small>${s}</small></div>`;function render(){let navs=[['Today','⌂'],['Plan','▦'],['Log','＋'],['Stats','▥'],['Coach','◎']];$('nav').innerHTML=navs.map(([n,i])=>`<button class="${page===n?'active':''}" onclick="go('${n}')"><span>${i}</span>${n}</button>`).join('');let w=Math.min(18,weekNow()),p=plan(w),k=runKm(weekLogs(w)),target=p.reduce((s,x)=>s+Number(x.km),0),d=p.find(x=>x.date===today())||(today()>dateAt(132)?{date:today(),am:'Post-block review',km:0,pm:'Recovery',detail:'Training block complete. Review race results and set the next target.'}:p[0]),r=readiness(latestRec());if(page==='Today')$('screen').innerHTML=`<div class="eyebrow">${esc(today())} · ${today()<start?'Preseason setup':'Week '+(w+1)}</div><h1>Today.</h1><div class="card"><div class="eyebrow">${today()<start?'Next session':'Today’s prescription'} · ${esc(d.date)}</div><h2 style="margin-top:10px">${esc(d.am)}</h2><div class="metric">${esc(d.km)} km</div><p>${esc(d.detail)}</p><div class="row"><small>EVENING</small><b>${esc(d.pm)}</b></div><button class="full" onclick="go('Log')">Log workout</button></div><div class="grid">${metric('Weekly running',fmt(k)+' / '+target+' km','Actual logged distance')}${metric('5K baseline',esc(data.profile.pb||'—'),'Goal: sub-20')}${metric('VO₂ max',esc(data.profile.vo2||'—'),'Manual entry')}${metric('Race countdown',data.profile.race?Math.max(0,Math.ceil((new Date(data.profile.race+'T12:00:00')-new Date(today()+'T12:00:00'))/86400000))+' days':'Not set','Date provisional')}</div>${card('Recovery · '+r[0],`<p>${r[1]}</p><button class="secondary full" onclick="kind='Recovery';go('Log')">Daily check-in</button>`)}${card('Weekly progress',`<div class="bar"><i style="width:${Math.min(100,k/Math.max(1,target)*100)}%"></i></div><small>${fmt(k)} km of ${target} km</small>`)} `;if(page==='Plan')renderPlan();if(page==='Log')renderLog();if(page==='Stats')renderStats();if(page==='Coach')renderCoach()}
+const card=(title,body)=>`<div class="card"><h2>${title}</h2>${body}</div>`,metric=(l,v,s='')=>`<div class="card"><small>${l}</small><div class="metric">${v}</div><small>${s}</small></div>`;function render(){let navs=[['Today','⌂'],['Plan','▦'],['Log','+'],['Stats','▥'],['Coach','◎']];$('nav').innerHTML=navs.map(([n,i])=>`<button class="${page===n?'active':''}" ${page===n?'aria-current="page"':''} onclick="go('${n}')"><span aria-hidden="true">${i}</span>${n==='Stats'?'Progress':n}</button>`).join('');let w=Math.min(18,weekNow()),p=plan(w),k=runKm(weekLogs(w)),target=p.reduce((s,x)=>s+Number(x.km),0),d=p.find(x=>x.date===today())||(today()>dateAt(132)?{date:today(),am:'Post-block review',km:0,pm:'Recovery',detail:'Training block complete. Review race results and set the next target.'}:p[0]),r=readiness(latestRec());if(page==='Today')$('screen').innerHTML=`<div class="eyebrow">${esc(today())} · ${today()<start?'Preseason setup':'Week '+(w+1)}</div><h1>Today.</h1><div class="card"><div class="eyebrow">${today()<start?'Next session':'Today’s prescription'} · ${esc(d.date)}</div><h2 style="margin-top:10px">${esc(d.am)}</h2><div class="metric">${esc(d.km)} km</div><p>${esc(d.detail)}</p><div class="row"><small>EVENING</small><b>${esc(d.pm)}</b></div><button class="full" onclick="go('Log')">Log workout</button></div><div class="grid">${metric('Weekly running',fmt(k)+' / '+target+' km','Actual logged distance')}${metric('5K baseline',esc(data.profile.pb||'—'),'Goal: sub-20')}${metric('VO₂ max',esc(data.profile.vo2||'—'),'Manual entry')}${metric('Race countdown',data.profile.race?Math.max(0,Math.ceil((new Date(data.profile.race+'T12:00:00')-new Date(today()+'T12:00:00'))/86400000))+' days':'Not set','Date provisional')}</div>${card('Recovery · '+r[0],`<p>${r[1]}</p><button class="secondary full" onclick="kind='Recovery';go('Log')">Daily check-in</button>`)}${card('Weekly progress',`<div class="bar"><i style="width:${Math.min(100,k/Math.max(1,target)*100)}%"></i></div><small>${fmt(k)} km of ${target} km</small>`)} `;if(page==='Plan')renderPlan();if(page==='Log')renderLog();if(page==='Stats')renderStats();if(page==='Coach')renderCoach()}
 function go(p){page=p;render();window.scrollTo(0,0)}function strengthTemplate(i,w){
  const alternating=w%2===1;
  const lift=(name,sets,reps,range=String(reps),rpe='',bodyweight=false)=>({name,sets,reps,range,rpe,bodyweight,detail:sets+' × '+range+(rpe?' / RPE '+rpe:'')});
@@ -65,7 +146,7 @@ function reflectPlanToggle(){const el=$('togglePlanWorkouts'),xs=[...document.qu
 document.addEventListener('toggle',e=>{if(e.target.matches?.('.plan-workout')){planOpen.set(e.target.dataset.planKey,e.target.open);reflectPlanToggle()}},true);
 function renderPlan(){let p=plan(week);$('screen').innerHTML=`<div class="eyebrow">Periodized · 19 weeks</div><h1>Training block.</h1><div class="row"><button class="secondary" onclick="week=Math.max(0,week-1);render()">‹</button><b>Week ${week+1} · ${p.reduce((s,d)=>s+Number(d.km),0)} km</b><button class="secondary" onclick="week=Math.min(18,week+1);render()">›</button></div><button id="togglePlanWorkouts" class="full secondary" onclick="togglePlanWorkouts()" ${[0,2].some(i=>plannedStrength(i,week))?'':'disabled'}>${[0,2].filter(i=>plannedStrength(i,week)).every(i=>planOpen.get(week+':'+i))?'Collapse all workouts':'Expand all workouts'}</button>${p.map((d,i)=>card('<span class="day-title">'+d.d+' / '+new Date(d.date+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'})+'</span>',`<div class="eyebrow">${esc(d.km)} km · AM</div><h3>${esc(d.am)}</h3><p>${esc(d.detail)}</p><div class="session-divider"><span class="session-label">02 / PM</span><p><b>${esc(d.pm)}</b></p>${i===0||i===2?sessionPrescription(i,week):''}</div><details><summary>Edit session</summary><label>Distance / km<input id="km${i}" type="number" min="0" step=".1" value="${esc(d.km)}"></label><label>AM<input id="am${i}" value="${esc(d.am)}"></label><label>PM<input id="pm${i}" value="${esc(d.pm)}"></label><label>Details<textarea id="dt${i}">${esc(d.detail)}</textarea></label><button onclick="editDay(${i})">Save changes</button></details>`)).join('')}${card('Station rotation','<p>Thursday: alternate SkiErg / RowErg emphasis; both easy when Sunday is hard. Saturday: light lunges, burpees, carries or sled technique; skip before demanding simulations. Every fourth week reduce load.</p>')}`}
 function editDay(i){let d=plan(week)[i];data.edits[d.date]={km:Math.max(0,Number($('km'+i).value)||0),am:$('am'+i).value,pm:$('pm'+i).value,detail:$('dt'+i).value};save();render()}
-function field(n,l,type='text',v='',extra=''){return `<label>${l}<input id="${n}" type="${type}" value="${esc(v)}" ${extra}></label>`}function selectField(n,l,opts){return `<label>${l}<select id="${n}">${opts.map(o=>`<option>${esc(o)}</option>`).join('')}</select></label>`}function renderLog(){let common=field('date','Date','date',today()),fields='';if(kind==='Run')fields=selectField('name','Run type',['Easy','VO₂ max','Threshold','Long run','HYROX compromised','Recovery','Other'])+`<div class="grid">${field('distance','Distance / km','number','','min="0.01" step=".01"')}${field('duration','Time / minutes','number','','min="0.1" step=".1"')}${field('startLocal','Optional start / device time','datetime-local')}${field('hr','Avg HR / bpm','number','','min="1"')}${field('rpe','RPE 1–10','number','','min="1" max="10"')}</div>`;if(kind==='Strength')fields=selectField('name','Exercise',lifts)+`<div class="grid">${field('weight','Weight lbs','number','','min="0" step=".5"')}${field('reps','Reps per set','number','','min="1"')}${field('sets','Number of sets','number','1','min="1"')}${field('rpe','RPE 1–10','number','','min="1" max="10"')}</div><details><summary>Log individual sets</summary><div class="setline"><small>SET</small><small>LB</small><small>REPS</small><small>RPE</small><small>DONE</small></div><div id="setrows"></div><button type="button" class="secondary full" onclick="addSetRow()">+ Add set</button><button type="button" class="full" onclick="saveIndividualSets()">Save checked sets</button></details><small>Use the standard fields for identical sets, or the individual set logger for varying loads.</small>`;if(kind==='Station')fields=selectField('name','Station',stationNames)+`<div class="grid">${field('distance','Distance metres','number','','min="0" step=".1"')}${field('duration','Time / seconds','number','','min="0" step=".1"')}${field('weight','Load lbs (specify total)','number','','min="0" step=".1"')}${field('reps','Reps / wall balls','number','','min="0"')}${field('rpe','RPE 1–10','number','','min="1" max="10"')}${field('breaks','Breaks / no-reps (notes)','text')}</div>`;if(kind==='Recovery')fields=`<div class="grid">${field('sleep','Sleep hours','number','','min="0" max="24" step=".1"')}${field('hrv','HRV ms','number','','min="0"')}${field('resthr','Resting HR bpm','number','','min="0"')}${field('fatigue','Fatigue 0–10','number','','min="0" max="10"')}${field('pain','Pain 0–10','number','','min="0" max="10"')}${field('vo2','Garmin VO₂ max','number','','min="0" step=".1"')}</div>${selectField('ill','Illness / concerning symptoms',['no','yes'])}`;$('screen').innerHTML=`<div class="eyebrow">SESSION INPUT</div><h1>Session log.</h1><div class="tabs">${['Run','Strength','Station','Recovery'].map(x=>`<button class="${kind===x?'':'secondary'}" onclick="kind='${x}';render()">${x}</button>`).join('')}</div><form class="card" onsubmit="event.preventDefault();submitLog()">${common}${fields}<label>Notes<textarea id="notes" placeholder="Splits, technique, how it felt…"></textarea></label><button class="full" type="submit">Save ${kind.toLowerCase()}</button></form>${card('Session history',data.logs.slice().reverse().slice(0,8).map(logRow).join('')||'<small>No workouts logged yet.</small>')}`}
+function field(n,l,type='text',v='',extra=''){return `<label>${l}<input id="${n}" type="${type}" value="${esc(v)}" ${extra}></label>`}function selectField(n,l,opts){return `<label>${l}<select id="${n}">${opts.map(o=>`<option>${esc(o)}</option>`).join('')}</select></label>`}function renderLog(){let common=field('date','Date','date',today()),fields='';if(kind==='Run')fields=selectField('name','Run type',['Easy','VO₂ max','Threshold','Long run','HYROX compromised','Recovery','Other'])+`<div class="grid">${field('distance','Distance / km','number','','min="0.01" step=".01"')}${field('duration','Time / minutes','number','','min="0.1" step=".1"')}${field('startLocal','Optional start / device time','datetime-local')}${field('hr','Avg HR / bpm','number','','min="1"')}${field('rpe','RPE 1–10','number','','min="1" max="10"')}</div>`;if(kind==='Strength')fields=selectField('name','Exercise',lifts)+`<div class="grid">${field('weight','Weight lbs','number','','min="0" step=".5"')}${field('reps','Reps per set','number','','min="1"')}${field('sets','Number of sets','number','1','min="1"')}${field('rpe','RPE 1–10','number','','min="1" max="10"')}</div><details><summary>Log individual sets</summary><div class="setline"><small>SET</small><small>LB</small><small>REPS</small><small>RPE</small><small>DONE</small></div><div id="setrows"></div><button type="button" class="secondary full" onclick="addSetRow()">+ Add set</button><button type="button" class="full" onclick="saveIndividualSets()">Save checked sets</button></details><small>Use the standard fields for identical sets, or the individual set logger for varying loads.</small>`;if(kind==='Station')fields=selectField('name','Station',stationNames)+`<div class="grid">${field('distance','Distance metres','number','','min="0" step=".1"')}${field('duration','Time / seconds','number','','min="0" step=".1"')}${field('weight','Load lbs (specify total)','number','','min="0" step=".1"')}${field('reps','Reps / wall balls','number','','min="0"')}${field('rpe','RPE 1–10','number','','min="1" max="10"')}${field('breaks','Breaks / no-reps (notes)','text')}</div>`;if(kind==='Recovery')fields=`<div class="grid">${field('sleep','Sleep hours','number','','min="0" max="24" step=".1"')}${field('hrv','HRV ms','number','','min="0"')}${field('resthr','Resting HR bpm','number','','min="0"')}${field('fatigue','Fatigue 0–10','number','','min="0" max="10"')}${field('pain','Pain 0–10','number','','min="0" max="10"')}${field('vo2','Garmin VO₂ max','number','','min="0" step=".1"')}</div>${selectField('ill','Illness / concerning symptoms',['no','yes'])}`;$('screen').innerHTML=`<div class="eyebrow">SESSION INPUT</div><h1>Log</h1><div class="tabs">${['Run','Strength','Station','Recovery'].map(x=>`<button class="${kind===x?'':'secondary'}" onclick="kind='${x}';render()">${x}</button>`).join('')}</div><form class="card" onsubmit="event.preventDefault();submitLog()">${common}${fields}<label>Notes<textarea id="notes" placeholder="Splits, technique, how it felt…"></textarea></label><button class="full" type="submit">Save ${kind.toLowerCase()}</button></form>${card('Session history',data.logs.slice().reverse().slice(0,8).map(logRow).join('')||'<small>No workouts logged yet.</small>')}`}
 function addSetRow(){let host=$('setrows');let row=document.createElement('div');row.className='setline';let n=host.children.length+1;let last=host.lastElementChild;let weight=last?last.querySelector('.sw').value:$('weight').value;let reps=last?last.querySelector('.sr').value:$('reps').value;let rpe=last?last.querySelector('.se').value:$('rpe').value;row.innerHTML=`<small>${String(n).padStart(2,'0')}</small><input aria-label="Set ${n} weight" class="sw" type="number" min="0" step=".5" value="${esc(weight)}"><input aria-label="Set ${n} repetitions" class="sr" type="number" min="1" value="${esc(reps)}"><input aria-label="Set ${n} RPE" class="se" type="number" min="1" max="10" step=".5" value="${esc(rpe)}"><input aria-label="Set ${n} completed" class="sc" type="checkbox">`;host.append(row)}function saveIndividualSets(){let rows=[...$('setrows').children].filter(r=>r.querySelector('.sc').checked);if(!rows.length)return alert('Check at least one completed set.');let date=$('date').value;if(!date)return alert('Choose a date.');let vals=rows.map(r=>({weight:r.querySelector('.sw').value,reps:r.querySelector('.sr').value,rpe:r.querySelector('.se').value}));if(vals.some(v=>v.weight===''||+v.weight<0||!Number.isInteger(+v.reps)||+v.reps<1||(v.rpe!==''&&(+v.rpe<1||+v.rpe>10))))return alert('Check weight, reps and RPE for completed sets.');let old=data.logs.slice();data.logs.push(...vals.map(v=>({...v,date,kind:'Strength',name:$('name').value,sets:'1',notes:$('notes').value,id:Date.now().toString(36)+Math.random().toString(36).slice(2,8)})));if(save()){render();alert('Completed sets saved.')}else data.logs=old}function logRow(l){return `<div class="row"><div><b>${esc(l.name||l.kind)}</b><br><small>${esc(l.date)} · ${esc(l.kind==='Run'?l.distance+' km · '+pace(l.distance,l.duration):l.kind==='Strength'?l.weight+' lb × '+l.reps+' × '+l.sets:[l.distance?l.distance+' m':'',l.duration?l.duration+' sec':'',l.reps?l.reps+' reps':'',l.weight?l.weight+' lb':''].filter(Boolean).join(' · '))}</small></div><button class="danger smallbtn" data-log-id="${esc(l.id)}" onclick="removeLog(this.dataset.logId)">Delete</button></div>`}function removeLog(id){if(confirm('Delete this entry?')){data.logs=data.logs.filter(l=>l.id!==id);save();render()}}function submitLog(){if(kind==='Strength'&&$('setrows')?.children.length)return alert('Use Save checked sets for individual set entries.');let v={};document.querySelectorAll('#screen form input,#screen form select,#screen form textarea').forEach(e=>v[e.id]=e.value);if(!v.date)return alert('Choose a date.');if(kind==='Run'){
  if(!(+v.distance>0&&+v.duration>0))return alert('Enter distance and duration.');
  if(v.startLocal){
@@ -133,11 +214,11 @@ let restTimer;function restLabel(){const end=Number(data.active?.restUntil)||0;i
 function tickRest(){const el=$('restClock'),value=restLabel();if(el)el.textContent=value;if(value==='REST COMPLETE'||!value){clearInterval(restTimer);restTimer=null}}
 function resumeRest(){if(!restTimer&&data.active?.restUntil>Date.now()){restTimer=setInterval(tickRest,250);tickRest()}}
 function startRest(){if(!data.active)return;clearInterval(restTimer);restTimer=null;data.active.restUntil=Date.now()+90000;save();resumeRest()}
-renderStats=function(){originalStats();$('screen').insertAdjacentHTML('beforeend',analytics()+garminRunsPanel()+sleepPanel()+weightAdvice()+raceLab())};renderCoach=function(){originalCoach();$('screen').insertAdjacentHTML('afterbegin',sleepPanel()+importPanel());$('screen').insertAdjacentHTML('beforeend',weightAdvice())};render=function(){originalRender();if(page==='Today')$('screen').insertAdjacentHTML('beforeend',sleepPanel());if(page==='Log'&&kind==='Strength'){$('screen').insertAdjacentHTML('afterbegin',activePanel());resumeRest()}if(page==='Plan'){$('screen').insertAdjacentHTML('afterbegin',card('Week / overview',plan(week).map((d,i)=>`<div class="row"><small>${esc(d.d)}</small><b>${esc(d.km)} km · ${esc(d.am)}</b><small>${data.logs.some(l=>l.date===d.date)?'Logged':'—'}</small></div>`).join('')+`<button class="full secondary" onclick="kind='Strength';go('Log')">Open strength session</button>`))}};
+renderStats=function(){originalStats();$('screen').insertAdjacentHTML('beforeend',analytics()+garminRunsPanel()+sleepPanel()+weightAdvice()+raceLab())};renderCoach=function(){originalCoach();$('screen').insertAdjacentHTML('afterbegin',sleepPanel()+importPanel());$('screen').insertAdjacentHTML('beforeend',weightAdvice())};render=function(){originalRender();if(page==='Today'){v2Today();$('screen').insertAdjacentHTML('beforeend',sleepPanel())}if(page==='Log'&&kind==='Strength'){$('screen').insertAdjacentHTML('afterbegin',activePanel());resumeRest()}};
 
 const cloudBase='https://uvikmzmddehniazzmxgc.supabase.co',cloudKey='sb_publishable_FuDH655zcI1zv-L3kLOwGQ_VAL-Hb4m';
 let cloudRecovery=[],cloudRuns=[],cloudWorkoutMessage='',cloudSession=null,cloudMessage='Sign in to read your private Garmin recovery history.',cloudBusy=false;
-function cloudPanel(){return card('Garmin / connected recovery',`<small>${esc(cloudMessage)}</small>${cloudSession?`<button class="full" onclick="cloudRead(true)" ${cloudBusy?'disabled':''}>Sync Garmin now</button><button class="secondary full" onclick="cloudRead(false)" ${cloudBusy?'disabled':''}>Refresh saved recovery</button><button class="secondary full" onclick="cloudLogout()">Sign out</button>`:`<form onsubmit="event.preventDefault();cloudLogin()"><label>Email<input id="cloudEmail" type="email" autocomplete="username" required></label><label>Password<input id="cloudPassword" type="password" autocomplete="current-password" required></label><button class="full" ${cloudBusy?'disabled':''}>Sign in & load recovery</button></form><a href="reset-password.html">Forgot password?</a>`}<p><small>Garmin recovery, synced runs and your session stay in memory. They are cleared on sign-out or reload and excluded from workout backups. Manual logs remain on this device.</small></p>`)}
+function cloudPanel(){return '<section id="cloudPanel" class="v2-bookmark">'+card('Garmin / connected recovery',`<small>${esc(cloudMessage)}</small>${cloudSession?`<button class="full" onclick="cloudRead(true)" ${cloudBusy?'disabled':''}>Sync Garmin now</button><button class="secondary full" onclick="cloudRead(false)" ${cloudBusy?'disabled':''}>Refresh saved recovery</button><button class="secondary full" onclick="cloudLogout()">Sign out</button>`:`<form onsubmit="event.preventDefault();cloudLogin()"><label>Email<input id="cloudEmail" type="email" autocomplete="username" required></label><label>Password<input id="cloudPassword" type="password" autocomplete="current-password" required></label><button class="full" ${cloudBusy?'disabled':''}>Sign in & load recovery</button></form><a href="reset-password.html">Forgot password?</a>`}<p><small>Garmin recovery, synced runs and your session stay in memory. They are cleared on sign-out or reload and excluded from workout backups. Manual logs remain on this device.</small></p>`)+'</section>'}
 async function cloudLogin(){if(cloudBusy)return;const email=$('cloudEmail').value,password=$('cloudPassword').value;$('cloudPassword').value='';cloudBusy=true;try{const res=await fetch(cloudBase+'/auth/v1/token?grant_type=password',{method:'POST',headers:{apikey:cloudKey,'Content-Type':'application/json'},body:JSON.stringify({email,password})});const j=await res.json();if(!res.ok||!j.access_token)throw Error('Sign-in failed. Check credentials.');cloudSession=j.access_token;cloudBusy=false;await cloudRead(false)}catch(e){cloudMessage=e.message;cloudBusy=false;render()}}
 function expireCloudSession(){cloudSession=null;cloudRecovery=[];cloudRuns=[];cloudWorkoutMessage='';cloudMessage='Session expired. Sign in again.'}
 function garminRow(row){
@@ -180,16 +261,23 @@ function garminRunsPanel(){
 async function cloudReadRuns(session,headers){
  if(cloudSession!==session)return;
  try{
-  const url=cloudBase+'/rest/v1/workouts?select=date,activity_type,name,distance_km,duration_minutes,avg_hr,garmin_id,start_time:details->>start_time&activity_type=eq.running&garmin_id=not.is.null&order=date.desc,id.desc&limit=150';
-  const r=await fetch(url,{headers,cache:'no-store'});
-  if(cloudSession!==session)return;
-  if(r.status===401){expireCloudSession();return}
-  if(!r.ok)throw Error('Synced workouts unavailable (HTTP '+r.status+').');
-  const rows=await r.json();if(cloudSession!==session)return;
-  if(!Array.isArray(rows))throw Error('Unexpected synced workout response.');
+  const url=cloudBase+'/rest/v1/workouts?select=date,activity_type,name,distance_km,duration_minutes,avg_hr,garmin_id,start_time:details->>start_time&activity_type=eq.running&garmin_id=not.is.null&order=date.desc,id.desc';
+  const rows=[], batch=150;
+  let partial=false;
+  for(let offset=0;;offset+=batch){
+   try{
+    const response=await fetch(url+'&limit='+batch+'&offset='+offset,{headers,cache:'no-store'});
+    if(cloudSession!==session)return;
+    if(response.status===401){expireCloudSession();return}
+    if(!response.ok)throw Error('Synced workouts unavailable (HTTP '+response.status+').');
+    const page=await response.json();if(cloudSession!==session)return;
+    if(!Array.isArray(page))throw Error('Unexpected synced workout response.');
+    rows.push(...page);if(page.length<batch)break;
+   }catch(e){if(!rows.length)throw e;partial=true;break}
+  }
   cloudRuns=rows.map(garminRow).filter(Boolean);
   const visible=runHistory().filter(x=>x.cloud).length;
-  cloudWorkoutMessage=cloudRuns.length?visible+' additional Garmin runs in Stats':'No synced Garmin runs yet';
+  cloudWorkoutMessage=cloudRuns.length?visible+' additional Garmin runs'+(partial?' · History incomplete, try Refresh':''):'No synced Garmin runs yet';
  }catch(e){if(cloudSession===session){cloudRuns=[];cloudWorkoutMessage=e.message}}
 }
 async function cloudRead(sync){
@@ -211,6 +299,349 @@ async function cloudRead(sync){
 }
 async function cloudLogout(){const token=cloudSession;cloudSession=null;cloudRecovery=[];cloudRuns=[];cloudWorkoutMessage='';cloudMessage='Signed out. Synced Garmin data cleared from this view.';render();if(token)try{await fetch(cloudBase+'/auth/v1/logout?scope=local',{method:'POST',headers:{apikey:cloudKey,Authorization:'Bearer '+token}})}catch{}}
 const v12Render=render;render=function(){v12Render();if(page==='Today'||page==='Coach'||page==='Stats')$('screen').insertAdjacentHTML('beforeend',cloudPanel())};
+
+const v2Weekdays=['M','T','W','T','F','S','S'];
+function v2PeriodDays(){
+ const d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()-(d.getDay()+6)%7);
+ return v2Weekdays.map((label,i)=>{const t=new Date(d);t.setDate(d.getDate()+i);return {label,date:localDate(t),full:t.toLocaleDateString('en-CA',{weekday:'long',month:'short',day:'numeric'}),day:t.getDate()}});
+}
+function v2Today(){
+ const now=today(),w=Math.min(18,weekNow()),p=plan(w),weekDays=v2PeriodDays(),history=runHistory(),distances=new Map();
+ for(const run of history){const km=num(run.distance);if(km!==null&&km>0)distances.set(run.date,(distances.get(run.date)||0)+km)}
+ const d=p.find(x=>x.date===now)||(now>dateAt(132)?{date:now,am:'Post-block review',km:0,pm:'Recovery',detail:'Training block complete. Review race results and set your next target.'}:p[0]);
+ const km=weekDays.reduce((sum,x)=>sum+(distances.get(x.date)||0),0),target=p.reduce((sum,x)=>sum+Number(x.km||0),0),onPlan=p.some(x=>x.date===now),pct=onPlan&&target>0?Math.round(km/target*100):null,peak=Math.max(1,...weekDays.map(x=>distances.get(x.date)||0));
+ const last=latestRec(),[state,note]=readiness(last),readings=[['Sleep',last?.sleep,' h'],['HRV',last?.hrv,' ms'],['Resting HR',last?.resthr,' bpm']];
+ const dateCopy=new Date(now+'T12:00:00').toLocaleDateString('en-CA',{weekday:'long',month:'long',day:'numeric'});
+ const recAction=cloudSession?'Garmin status':'Connect Garmin';
+ const word=onPlan?'Today’s training':(now<start?'Next scheduled session':'Training');
+ const raceDays=data.profile.race?Math.max(0,Math.ceil((Date.parse(data.profile.race)-Date.parse(now))/86400000)):null;
+ $('screen').innerHTML=`<div class="v2-head"><p class="eyebrow">${esc(dateCopy)} · ${onPlan?'Week '+(w+1):'Hybrid performance'}</p><h1>Today</h1></div>
+ <section class="card"><h2>Weekly distance</h2><div class="v2-ring-row"><svg class="v2-ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46"></circle><circle cx="50" cy="50" r="46" pathLength="100" stroke-dasharray="${Math.min(100,pct||0)} 100"></circle></svg><div><span class="v2-reading">${fmt(km)} km</span><small>${pct===null?'Current calendar week':pct+'% of '+fmt(target)+' km planned'}</small></div></div>
+ <div class="v2-week">${weekDays.map(x=>{const v=distances.get(x.date)||0;return `<div aria-label="${esc(x.full)}: ${v?fmt(v)+' km':'No run recorded'}" title="${esc(x.full)}: ${v?fmt(v)+' km':'No run recorded'}"><span class="v2-daybar"><i style="height:${100*v/peak}%"></i></span><small>${x.label}</small></div>`}).join('')}</div>${km===0?'<small>No runs recorded this week.</small>':''}</section>
+ <section class="card"><div class="v2-section-head"><h2>Recovery · ${esc(state)}</h2><button type="button" class="secondary" onclick="this.closest('main').querySelector('#cloudPanel')?.scrollIntoView({block:'start'})">${recAction}</button></div><div class="v2-readings">${readings.map(([label,value,unit])=>`<div><small>${label}</small><span>${num(value)===null?'—':esc(value)+unit}</span></div>`).join('')}</div><small>${last?esc(last.date)+' · '+esc(last.source||'Manual'):'No recovery recorded'}</small><p>${esc(note)}</p><button class="secondary full" onclick="kind='Recovery';go('Log')">Daily check-in</button></section>
+ <section class="card v2-today-session"><p class="eyebrow">${word} · ${esc(d.date)}</p><h2>${esc(d.am)}</h2><div class="metric">${esc(d.km)} km planned</div><p>${esc(d.detail)}</p><div class="row"><small>Evening</small><span>${esc(d.pm)}</span></div><button class="full" onclick="go('Log')">Log workout</button></section>
+ <div class="grid">${metric('5K baseline',esc(data.profile.pb||'—'),'Goal: sub-20')}${metric('VO₂ max',esc(recs().filter(r=>num(r.vo2)!==null).at(-1)?.vo2||data.profile.vo2||'—'),'Garmin or manual')}${metric('Race countdown',Number.isFinite(raceDays)?raceDays+' days':'Not set','Date provisional')}</div>`;
+}
+const v2PlanBase=renderPlan;
+renderPlan=function(){
+ v2PlanBase();const view=$('screen'),planDays=plan(week);view.querySelector('h1').textContent='Plan';
+ const rows=[...view.querySelectorAll('.day-title')].map(e=>e.closest('.card'));
+ rows.forEach((el,i)=>{el.id='v2-plan-day-'+i;el.classList.add('v2-bookmark')});
+ const label=week>=17?'Taper':week%4===3?'Deload':week<8?'Base':'Build';
+ view.querySelector('h1').insertAdjacentHTML('afterend',`<p class="eyebrow">${label} block · Week ${week+1} of 19</p><div class="v2-week">${planDays.map((d,i)=>`<a href="#v2-plan-day-${i}" aria-label="${esc(d.d+' '+d.date)}" ${d.date===today()?'aria-current="date"':''} onclick="event.preventDefault();$('v2-plan-day-${i}').scrollIntoView({block:'start'})"><small>${v2Weekdays[i]}</small>${Number(d.date.slice(-2))}</a>`).join('')}</div>`);
+};
+function v2CoachPrompt(prompt){
+ const q=$('v2-coach-question'),out=$('v2-coach-report');if(prompt)q.value=prompt;
+ if(!q.value.trim())return q.focus();out.value=q.value.trim()+'\n\n'+report();out.hidden=false;$('v2-copy').hidden=false;out.focus();out.select();
+}
+async function v2CoachCopy(){
+ const out=$('v2-coach-report');
+ try{await navigator.clipboard.writeText(out.value);$('v2-coach-status').textContent='Copied. Paste into your ChatGPT coaching conversation when ready.'}catch{out.focus();out.select();$('v2-coach-status').textContent='Select and copy the report manually.'}
+}
+const v2CoachBase=renderCoach;
+renderCoach=function(){
+ v2CoachBase();const view=$('screen'),heading=view.querySelector('h1');heading.textContent='Coach';
+ const intro=heading.previousElementSibling;intro.textContent='Training review';
+ intro.remove();heading.remove();view.prepend(intro,heading);
+ heading.insertAdjacentHTML('afterend',card('Ask Coach',`<p>Build a private coaching report to copy into ChatGPT. Nothing is sent automatically.</p>
+ <button class="v2-prompt" type="button" onclick="v2CoachPrompt(this.textContent)">Review my training load</button><button class="v2-prompt" type="button" onclick="v2CoachPrompt(this.textContent)">Where can I improve for HYROX?</button>
+ <form class="v2-coach-compose" onsubmit="event.preventDefault();v2CoachPrompt()"><label>Your question<input id="v2-coach-question" autocomplete="off" maxlength="500"></label><button type="submit">Build report</button></form><textarea id="v2-coach-report" hidden readonly aria-label="Coaching report"></textarea><button id="v2-copy" class="secondary full" hidden onclick="v2CoachCopy()">Copy report</button><small id="v2-coach-status" role="status"></small>`));
+ const legacy=view.querySelector('#report')?.closest('.card');legacy?.remove();
+};
+
+/* FORM V2 workout logger. Existing form-v1 draft, log, and programme schemas are retained. */
+function formV2LiftSessions(name){
+  const sessions=new Map();
+  for(const l of data.logs){
+    if(l.kind!=='Strength'||l.name!==name||num(l.weight)===null||Number(l.weight)<0||!(Number(l.reps)>0))continue;
+    if(!sessions.has(l.date))sessions.set(l.date,[]);
+    sessions.get(l.date).push(l);
+  }
+  return [...sessions.entries()].sort((a,b)=>String(b[0]).localeCompare(String(a[0])));
+}
+function formV2LiftLine(logs){
+  return logs.map(l=>esc(l.weight)+' lb × '+esc(l.reps)+(Number(l.sets)>1?' × '+esc(l.sets)+' sets':'')).join(' · ');
+}
+function formV2LiftHistory(name, id){
+  const history=formV2LiftSessions(name),last=history[0];
+  return `<p class="workout-v2-previous"><span>Previous</span> ${last?formV2LiftLine(last[1]):'No working sets logged'}</p>`
+    +(history.length?`<details class="workout-v2-history" id="${id}"><summary>Exercise history · ${history.length} ${history.length===1?'date':'dates'}</summary>${history.slice(0,10).map(([date,logs])=>`<div class="workout-v2-history-row"><time datetime="${esc(date)}">${esc(date)}</time><span>${formV2LiftLine(logs)}</span></div>`).join('')}${history.length>10?'<p class="muted">Latest 10 dates shown. Older sets remain in Workout history.</p>':''}</details>`:'');
+}
+function formV2Exercise(e,j){
+  return `<section class="workout-v2-exercise" aria-labelledby="workoutEx${j}"><p class="workout-v2-kicker">EXERCISE ${j+1} / ${data.active.ex.length}</p><h3 id="workoutEx${j}" tabindex="-1">${esc(e.n)}</h3><p class="workout-v2-prescription">${esc(e.detail||e.count+' × '+e.reps)}</p>${formV2LiftHistory(e.n,'workoutHistory'+j)}
+  <div class="workout-v2-grid" aria-hidden="true"><span>Set</span><span>Weight (lb)</span><span>Reps</span><span>RPE</span><span>Done</span></div>
+  ${e.sets.map((x,i)=>`<div id="workoutRow${j}-${i}" class="workout-v2-grid workout-v2-row${x.done?' is-done':''}">
+  <span>${i+1}</span><input aria-label="Set ${i+1} weight, pounds" inputmode="decimal" type="number" min="0" step="any" value="${esc(x.w)}" oninput="formV2Set(${j},${i},'w',this.value)">
+  <input aria-label="Set ${i+1} repetitions" inputmode="numeric" type="number" min="1" step="1" value="${esc(x.r)}" oninput="formV2Set(${j},${i},'r',this.value)">
+  <input aria-label="Set ${i+1} RPE, optional" inputmode="decimal" type="number" min="1" max="10" step=".5" value="${esc(x.e)}" oninput="formV2Set(${j},${i},'e',this.value)">
+  <label class="workout-v2-check"><input aria-label="Mark set ${i+1} completed" type="checkbox" ${x.done?'checked':''} onchange="formV2Set(${j},${i},'done',this.checked,this)"><span aria-hidden="true">✓</span></label></div>`).join('')}
+  <button type="button" class="secondary workout-v2-add" onclick="formV2Add(${j})">+ Add set</button></section>`;
+}
+const formV2OldActivePanel=activePanel;
+activePanel=function(){
+  const d=data.active;
+  if(!d)return formV2OldActivePanel().replace('class="card"','class="card workout-v2-start"');
+  const sets=d.ex.flatMap(e=>e.sets),done=sets.filter(s=>s.done).length;
+  const focused=Boolean(d.focusMode),n=d.idx;
+  return `<section class="workout-v2-shell" aria-label="Active workout"><div class="workout-v2-heading"><div><p class="workout-v2-kicker">ACTIVE WORKOUT</p><h2>${esc(d.name)}</h2></div><button type="button" class="secondary" aria-pressed="${focused}" onclick="formV2Focus()">${focused?'✓ Focus':'Focus'}</button></div>
+  <p class="workout-v2-progress"><span id="workoutCount">${done} / ${sets.length} sets complete</span><small>${esc(d.date)} · Draft on this device</small></p><progress id="workoutProgress" max="${sets.length||1}" value="${done}" aria-label="Workout sets completed"></progress>
+  ${focused?formV2Exercise(d.ex[n],n):d.ex.map(formV2Exercise).join('')}
+  ${focused?`<div class="workout-v2-actions"><button type="button" class="secondary" ${n===0?'disabled':''} onclick="formV2Move(-1)">‹ Previous exercise</button><button type="button" class="secondary" ${n===d.ex.length-1?'disabled':''} onclick="formV2Move(1)">Next exercise ›</button></div>`:''}
+  <div class="workout-v2-finish"><button type="button" class="workout-v2-rest-indicator secondary" id="workoutRestIndicator" onclick="$('workoutRestSeconds').scrollIntoView({block:'center'})" hidden></button><div class="workout-v2-rest"><label for="workoutRestSeconds">Rest duration<select id="workoutRestSeconds" onchange="formV2RestPreference(this.value)">${[30,60,90,120,180,240].map(x=>`<option value="${x}" ${(Number(d.restSeconds)||90)===x?'selected':''}>${x} sec</option>`).join('')}</select></label><button type="button" class="secondary" onclick="startRest()">Start rest</button><div id="restClock" role="timer" aria-label="Rest remaining">${restLabel()}</div></div>
+  <label class="workout-v2-auto"><input type="checkbox" ${d.autoRest!==false?'checked':''} onchange="formV2Auto(this.checked)"> Auto-start rest after checking a set</label>
+  <button type="button" class="full" onclick="finishActive()">Save completed sets</button><small>Only checked sets are saved. Log station and erg work under Station.</small>
+  <details class="workout-v2-history"><summary>Workout options</summary><button type="button" class="danger" onclick="formV2Discard()">Discard draft</button></details></div></section>`;
+};
+function formV2Focus(){
+  const d=data.active;let old=d.focusMode;d.focusMode=!old;if(!save()){d.focusMode=old;return}render();document.querySelector('.workout-v2-heading button')?.focus({preventScroll:true});
+}
+function formV2Move(dir){
+  const d=data.active,old=d.idx;d.idx=Math.max(0,Math.min(d.ex.length-1,d.idx+dir));if(!save()){d.idx=old;return}render();
+  const heading=$('workoutEx'+d.idx);heading?.focus({preventScroll:true});heading?.scrollIntoView({block:'center'});
+}
+function formV2Set(j,i,key,value,control){
+  const d=data.active,row=d.ex[j].sets[i],old=row[key],oldIdx=d.idx,oldRest=d.restUntil;
+  if(key==='done'&&value&&(num(row.w)===null||Number(row.w)<0||!Number.isInteger(Number(row.r))||Number(row.r)<1||(num(row.e)!==null&&(Number(row.e)<1||Number(row.e)>10)))){
+    control.checked=false;alert('Enter a valid weight and rep count first. RPE is optional, from 1 to 10.');return;
+  }
+  row[key]=value;d.idx=j;
+  if(key==='done'&&value&&d.autoRest!==false)d.restUntil=Date.now()+1000*(Number(d.restSeconds)||90);
+  if(!save()){row[key]=old;d.idx=oldIdx;d.restUntil=oldRest;if(control)control.checked=Boolean(old);return}
+  if(key==='done'){
+    const sets=d.ex.flatMap(e=>e.sets),total=sets.filter(x=>x.done).length;
+    $('workoutRow'+j+'-'+i)?.classList.toggle('is-done',value);
+    if($('workoutCount'))$('workoutCount').textContent=total+' / '+sets.length+' sets complete';
+    if($('workoutProgress'))$('workoutProgress').value=total;
+    if(d.restUntil!==oldRest){resumeRest();tickRest()}
+  }
+}
+function formV2Add(j){
+  const d=data.active,e=d.ex[j],last=e.sets.at(-1),oldIdx=d.idx;
+  e.sets.push({w:last?.w??'',r:last?.r??e.reps,e:'',done:false});d.idx=j;
+  if(!save()){e.sets.pop();d.idx=oldIdx;return}
+  render();$('workoutRow'+j+'-'+(e.sets.length-1))?.querySelector('input')?.focus({preventScroll:true});
+}
+function formV2RestPreference(val){
+  const d=data.active,old=d.restSeconds;d.restSeconds=Number(val);if(!save()){d.restSeconds=old;$('workoutRestSeconds').value=old||90}
+}
+function formV2Auto(val){
+  const d=data.active,old=d.autoRest;d.autoRest=val;if(!save()){d.autoRest=old;render()}
+}
+startRest=function(){
+  const d=data.active;if(!d)return;const old=d.restUntil;
+  d.restUntil=Date.now()+1000*(Number(d.restSeconds)||90);
+  if(!save()){d.restUntil=old;return}resumeRest();tickRest();
+};
+function formV2Discard(){
+  const d=data.active;if(!d||!confirm('Discard active draft? Saved workouts are not affected.'))return;
+  delete data.active;if(!save()){data.active=d;return}tickRest();render();
+}
+const formV2BaseTickRest=tickRest;
+tickRest=function(){
+  formV2BaseTickRest();const el=$('workoutRestIndicator');if(!el)return;
+  const label=restLabel();el.hidden=!label||label==='REST COMPLETE';
+  if(!el.hidden)el.textContent=label;
+};
+const formV2RenderWithLogging=render;
+render=function(){
+  formV2RenderWithLogging();
+  if(page!=='Log'||kind!=='Strength')return;
+  const screen=$('screen'),form=screen.querySelector('form'),panel=screen.querySelector('.workout-v2-shell,.workout-v2-start');
+  if(panel&&form&&panel!==form)form.before(panel);
+  screen.querySelector('h1')?.replaceChildren('Log');tickRest();
+  const name=$('name');if(name){
+    const history=document.createElement('div');history.className='workout-v2-manual-history';
+    const refresh=()=>{history.innerHTML=formV2LiftHistory(name.value,'workoutManualHistory')};
+    refresh();name.closest('label').after(history);name.addEventListener('change',refresh);
+  }
+};
+
+// FORM 2.0 Progress: derived from reconciled runs and local workout records.
+(() => {
+  let period='Week', offset=0, view='Progress', subview='Overview', lift='';
+  const weekday=['M','T','W','T','F','S','S'];
+  const monthNames=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const formats=['Open Solo','Pro Solo','Open Doubles','Pro Doubles','Other'];
+  const axes=['Ski','Push','Pull','Burpees','Row','Carry','Lunges','Wall balls'];
+  const validDate=v=>typeof v==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(v)&&!isNaN(new Date(v+'T12:00:00'))&&localDate(new Date(v+'T12:00:00'))===v;
+  const positive=v=>num(v)>0?num(v):null;
+  const nonnegative=v=>num(v)!==null&&num(v)>=0?num(v):null;
+  const natural=v=>Number.isSafeInteger(+v)&&+v>0?+v:null;
+  const buildPeriod=()=>{
+    const now=new Date(today()+'T12:00:00');
+    let a;
+    if(period==='Week') {
+      a=new Date(now);
+      a.setDate(a.getDate()-(a.getDay()+6)%7+offset*7);
+      return Array.from({length:7},(_,i)=>{const d=new Date(a); d.setDate(a.getDate()+i);return {key:localDate(d), label:weekday[i], tick:weekday[i]};});
+    }
+    if(period==='Month') {
+      a=new Date(now.getFullYear(),now.getMonth()+offset,1,12);
+      const length=new Date(a.getFullYear(),a.getMonth()+1,0,12).getDate();
+      return Array.from({length},(_,i)=>{const d=new Date(a.getFullYear(),a.getMonth(),i+1,12);return {key:localDate(d),label:String(i+1),tick:i===0||i===length-1||(i+1)%5===0?String(i+1):''};});
+    }
+    return monthNames.map((m,i)=>({key:String(now.getFullYear()+offset)+'-'+String(i+1).padStart(2,'0'),label:m,tick:m}));
+  };
+  const button=(id,label,selected)=>`<button class="secondary p2-tab" id="${id}" type="button" aria-pressed="${selected}">${esc(label)}</button>`;
+  const toggle=(items,label,selected,prefix)=>`<div class="p2-tabs" role="group" aria-label="${esc(label)}">${items.map((n,i)=>button(prefix+i,n,n===selected)).join('')}</div>`;
+  const p2number=x=>new Intl.NumberFormat('en-CA',{maximumFractionDigits:1}).format(x);
+  const change=(id,fn)=>$(id)?.addEventListener('change',fn);
+  const click=(id,fn)=>$(id)?.addEventListener('click',fn);
+  function chart(title,bins,unit,morph,total) {
+    const observed=bins.filter(b=>b.records);
+    if(!observed.length)return `<section class="p2-instrument"><h2>${title}</h2><p class="muted">No recorded data for this period.</p></section>`;
+    const W=420,H=124,Y=96,X=17,inner=W-2*X,step=inner/bins.length,bw=Math.max(2,Math.min(17,step*.64));
+    const peak=Math.max(1,...observed.map(b=>b.value));
+    const yy=v=>Y-(v/peak)*78;
+    const xx=i=>X+step*(i+.5);
+    let path='';
+    if(morph==='line') {
+      // Join consecutive buckets only. Missing values never become zeroes or interpolated effort.
+      let previous=-2;
+      bins.forEach((b,i)=>{if(!b.records)return; path+=(i===previous+1?' L':' M')+xx(i)+' '+yy(b.value); previous=i;});
+    }
+    const line=morph==='line'?`<path d="${path}" fill="none" stroke="currentColor" stroke-width="1.6" vector-effect="non-scaling-stroke"/>`:'';
+    const markers=bins.map((b,i)=>!b.records?'':morph==='line'?`<circle cx="${xx(i)}" cy="${yy(b.value)}" r="2.6" fill="currentColor"/>`:`<rect x="${xx(i)-bw/2}" y="${Math.min(Y-1,yy(b.value))}" width="${bw}" height="${Math.max(1,Y-yy(b.value))}" rx="1" fill="currentColor"/>`).join('');
+    return `<section class="p2-instrument"><h2>${title}</h2><p class="p2-kpi">${total}</p>
+      <svg viewBox="0 0 ${W} ${H}" class="p2-chart" role="img" aria-label="${title}. Recorded data can be opened below.">${[Y/2,Y].map(y=>`<path d="M ${X} ${y} H ${W-X}" class="p2-grid"/>`).join('')}${line}${markers}${bins.map((b,i)=>b.tick?`<text x="${xx(i)}" y="116" text-anchor="middle">${esc(b.tick)}</text>`:'').join('')}</svg>
+      <details class="p2-chart-data"><summary>Recorded values</summary>${observed.map(b=>`<div class="row"><span>${esc(b.key)}</span><span>${p2number(b.value)} ${unit}</span></div>`).join('')}</details></section>`;
+  }
+  function volumeChart(){
+    const bins=buildPeriod(), keyLength=period==='Year'?7:10, first=bins[0].key,last=bins.at(-1).key;
+    const inside=x=>validDate(x.date)&&x.date<=today()&&x.date.slice(0,keyLength)>=first&&x.date.slice(0,keyLength)<=last;
+    const runs=runHistory().filter(x=>inside(x)&&positive(x.distance)!==null);
+    const weights=data.logs.filter(x=>x.kind==='Strength'&&inside(x)&&nonnegative(x.weight)!==null&&natural(x.reps)!==null&&natural(x.sets??1)!==null);
+    const knownLifts=[...new Set(weights.map(x=>String(x.name||'')).filter(Boolean))].sort();
+    const filtered=weights.filter(x=>!lift||x.name===lift);
+    const group=(rows,aggregate)=>{const list=new Map();for(const x of rows){const k=x.date.slice(0,keyLength);if(!list.has(k))list.set(k,[]);list.get(k).push(x);}return bins.map(b=>{const rows=list.get(b.key)||[];return {...b,records:rows.length,value:aggregate(rows)};});};
+    const sum=(rows,fn)=>rows.reduce((v,x)=>v+fn(x),0), totalDistance=sum(runs,x=>+x.distance);
+    const distance=group(runs,rows=>sum(rows,x=>+x.distance));
+    const tonnage=group(filtered,rows=>sum(rows,x=>+x.weight*+x.reps*+(x.sets??1)));
+    const totalSets=sum(filtered,x=>+(x.sets??1)), totalWeight=sum(tonnage,x=>x.value);
+    const minDate=first+(period==='Year'?'-01':'');
+    const title=period==='Week'?first+' to '+last:period==='Month'?monthNames[Number(first.slice(5,7))-1]+' '+first.slice(0,4):first.slice(0,4);
+    const opts=[...new Set([...knownLifts,...(lift?[lift]:[])])];
+    return `${toggle(['Week','Month','Year'],'Chart period',period,'p2-period')}
+     <div class="p2-range"><button type="button" class="secondary" id="p2-prev" aria-label="Previous ${period.toLowerCase()}" ${minDate<'1901'?'disabled':''}>‹</button><span aria-live="polite">${esc(title)}</span><button type="button" class="secondary" id="p2-next" aria-label="Next ${period.toLowerCase()}" ${offset===0?'disabled':''}>›</button></div>
+     ${chart('Running distance',distance,'km','bar',p2number(totalDistance)+' km <small>· '+runs.length+' runs</small>')}
+     <label>Strength exercise <select id="p2-lift"><option value="">All exercises</option>${opts.map(n=>`<option value="${esc(n)}" ${n===lift?'selected':''}>${esc(n)}</option>`).join('')}</select></label>
+     ${chart('Strength volume',tonnage,'lb','line',p2number(totalWeight)+' lb <small>· '+totalSets+' sets</small>')}
+     <p class="muted p2-note">Volume = recorded weight × reps × sets. Unweighted work is counted in sets, not load. Sync or sign in below for Garmin runs.</p>`;
+  }
+  const settings=()=>data.hyroxV2&&typeof data.hyroxV2==='object'&&!Array.isArray(data.hyroxV2)?data.hyroxV2:{};
+  const mode=()=>formats.includes(settings().division)?settings().division:formats.includes(data.profile.division)?data.profile.division:'';
+  const setup=()=>typeof settings().setup==='string'?settings().setup:'';
+  const targets=()=>Array.isArray(settings().targets)?settings().targets:[];
+  const time=x=>{
+    if(!positive(x))return '—';
+    let s=Math.round(+x);
+    return s>=3600?Math.floor(s/3600)+':'+String(Math.floor(s/60)%60).padStart(2,'0')+':'+String(s%60).padStart(2,'0'):Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+  };
+  const gap=x=>x===0?'On target':(x>0?'+':'−')+time(Math.abs(x));
+  const stored=(key)=>Array.isArray(settings()[key])?settings()[key]:[];
+  function saveHx(patch){
+    const old=data.hyroxV2;
+    data.hyroxV2={...settings(),...patch};
+    if(!save()){if(old===undefined)delete data.hyroxV2;else data.hyroxV2=old;return false;}
+    return true;
+  }
+  function benchmarkRecords(){
+    return stored('benchmarks').filter(x=>x&&x.division===mode()&&x.setup===setup()&&validDate(x.date)&&x.date<=today()&&Array.isArray(x.times)).sort((a,b)=>a.date.localeCompare(b.date));
+  }
+  function radar(current,baseline,target){
+    const W=360,C=180,R=103;
+    const polar=(i,r)=>[C+Math.sin(i*Math.PI/4)*r,C-Math.cos(i*Math.PI/4)*r];
+    const ratios=(series)=>stationNames.map((_,i)=>positive(target[i])&&positive(series[i])?target[i]/series[i]:null);
+    const values=[['target',stationNames.map((_,i)=>positive(target[i])?1:null)],['baseline',ratios(baseline)],['current',ratios(current)]];
+    if(!values[0][1].some(v=>v!==null))return '<p class="muted">Set station targets to plot the radar. Only comparable, recorded station times are shown.</p>';
+    const peak=Math.max(1,...values.flatMap(([,x])=>x.map(v=>v??0)));
+    const points=(r)=>axes.map((_,i)=>polar(i,r).join(',')).join(' ');
+    const guides=[.25,.5,.75,1].map(v=>`<polygon points="${points(R*v)}" class="p2-grid" fill="none"/>`).join('');
+    const spokes=axes.map((a,i)=>{const [x,y]=polar(i,R),[lx,ly]=polar(i,R+26);return `<path d="M${C} ${C}L${x} ${y}" class="p2-grid"/><text x="${lx}" y="${ly}" text-anchor="middle" dominant-baseline="central">${esc(a)}</text>`;}).join('');
+    const marks=values.map(([k,vs])=>`<g class="p2-radar-${k}">${vs.map((v,i)=>{if(v===null)return '';const [x,y]=polar(i,R*v/peak),next=vs[(i+1)%8];const [nx,ny]=next===null?[0,0]:polar(i+1,R*next/peak);return (next===null?'':`<path d="M${x} ${y}L${nx} ${ny}" fill="none" stroke="currentColor"/>`)+`<circle cx="${x}" cy="${y}" r="3" fill="currentColor"/>`;}).join('')}</g>`).join('');
+    return `<div class="p2-radar"><svg class="p2-chart" viewBox="0 33 ${W} 294" role="img" aria-label="HYROX radar. Athlete times and targets are also listed in the station table.">${guides}${spokes}${marks}</svg><div class="p2-key"><span class="p2-radar-current">● Current</span><span class="p2-radar-baseline">● Baseline</span><span class="p2-radar-target">● Target</span></div><p class="muted p2-note">Farther out means faster relative to your target. Unrecorded stations are left blank.</p></div>`;
+  }
+  function table(current,baseline,target){
+    return `<table class="p2-table"><thead><tr><th scope="col">Station</th><th scope="col">Current</th><th scope="col">Baseline</th><th scope="col">Target</th></tr></thead><tbody>${stationNames.map((n,i)=>`<tr><th scope="row">${esc(n)}</th><td>${time(current[i])}</td><td>${time(baseline[i])}</td><td>${time(target[i])}</td></tr>`).join('')}</tbody></table>`;
+  }
+  function inputs(times){return stationNames.map((n,i)=>`<label>${esc(n)} / sec<input name="t${i}" type="number" inputmode="numeric" step="1" min="1" max="36000" value="${esc(nonnegative(times?.[i])??'')}"></label>`).join('');}
+  function raceHistory(){
+    return stored('races').filter(x=>x&&x.division===mode()&&validDate(x.date)&&x.date<=today()&&positive(x.time)).sort((a,b)=>a.date.localeCompare(b.date)).reverse();
+  }
+  function overview(){
+    const rows=benchmarkRecords(), target=targets(), current=stationNames.map((_,i)=>rows.map(x=>x.times[i]).filter(positive).at(-1)), baseline=stationNames.map((_,i)=>rows.map(x=>x.times[i]).filter(positive)[0]);
+    const races=raceHistory(), goal=positive(settings().raceGoal), result=races.find(x=>x.source==='Official');
+    return `<section class="p2-instrument"><h2>Station radar</h2><p class="muted p2-note">${mode()?esc(mode())+(setup()?' · '+esc(setup()):''):'Set your division and set-up in Benchmarks.'}</p>${radar(current,baseline,target)}${table(current,baseline,target)}</section>
+      <section class="p2-instrument"><h2>Race target gap</h2>${goal&&result?`<p class="p2-kpi">${gap(result.time-goal)}</p><small>${time(result.time)} latest official · ${time(goal)} target · ${esc(result.date)}</small>`:`<p class="muted">${goal?'Log an official result in this division to calculate the gap.':'Set a race target in Benchmarks to calculate the gap.'}</p>`}</section>`;
+  }
+  function benchmarkForm(){
+    return `<section class="p2-instrument"><h2>Comparable set-up</h2>
+    <form id="p2-hx-config">
+      <label>Division <select name="division" required><option value="">Choose division</option>${formats.map(n=>`<option ${n===mode()?'selected':''}>${esc(n)}</option>`).join('')}</select></label>
+      <label>Set-up label <input name="setup" maxlength="120" required value="${esc(setup())}" placeholder="Venue, loads and standards"></label>
+      <p class="muted p2-note">Compare only the same station distances, loads, movement standards and set-up. Changing the label opens a separate series and preserves earlier benchmarks.</p>
+      <button type="submit" class="secondary">Save set-up</button>
+    </form></section>
+    ${mode()&&setup()?`<section class="p2-instrument"><h2>Targets</h2><form id="p2-hx-target"><label>Full race target / total seconds<input name="goal" type="number" inputmode="numeric" min="1" max="36000" value="${esc(positive(settings().raceGoal)??'')}"></label><details><summary>Station target times</summary><div class="p2-fields">${inputs(targets())}</div></details><button type="submit" class="secondary">Save targets</button></form></section>
+    <section class="p2-instrument"><h2>Record station benchmark</h2><form id="p2-hx-result"><label>Date<input name="date" type="date" value="${today()}" max="${today()}" required></label><div class="p2-fields">${inputs()}</div><p class="muted p2-note">Enter time only for stations completed to the saved set-up.</p><button type="submit">Save benchmark</button></form></section>`:''}`;
+  }
+  function splits(){
+    const rows=benchmarkRecords(), target=targets();
+    return `<section class="p2-instrument"><h2>Station target gaps</h2>${stationNames.map((n,i)=>{const x=rows.map(r=>r.times[i]).filter(positive).at(-1);return `<div class="row"><span>${esc(n)}</span><small>${positive(x)&&positive(target[i])?gap(x-target[i]):'—'}</small></div>`;}).join('')}</section>
+    <section class="p2-instrument"><h2>Race results</h2>${raceHistory().map(x=>`<div class="row"><span>${esc(x.date)} · ${esc(x.source)}</span><span>${time(x.time)}</span></div>`).join('')||'<p class="muted">No saved results in this division.</p>'}
+    ${mode()?`<form id="p2-hx-race"><label>Date<input name="date" type="date" value="${today()}" max="${today()}" required></label><label>Type<select name="source"><option>Official</option><option>Simulation</option></select></label><label>Total seconds<input name="time" type="number" inputmode="numeric" min="1" max="36000" required></label><button type="submit">Save race result</button></form>`:'<p class="muted">Choose your division in Benchmarks first.</p>'}</section>`;
+  }
+  const views=['Progress','HYROX'], subviews=['Overview','Benchmarks','Splits'], periods=['Week','Month','Year'];
+  const update=(focus)=>{
+    const host=$('p2-module');
+    if(!host)return;
+    host.innerHTML=toggle(views,'Performance view',view,'p2-view')+(view==='Progress'?volumeChart():toggle(subviews,'HYROX view',subview,'p2-sub')+(subview==='Overview'?overview():subview==='Benchmarks'?benchmarkForm():splits()))+'<p class="p2-announcement" id="p2-announcement" role="status"></p>';
+    views.forEach((n,i)=>click('p2-view'+i,()=>{view=n;update('p2-view'+i);}));
+    subviews.forEach((n,i)=>click('p2-sub'+i,()=>{subview=n;update('p2-sub'+i);}));
+    periods.forEach((n,i)=>click('p2-period'+i,()=>{period=n;offset=0;update('p2-period'+i);}));
+    click('p2-prev',()=>{offset--;update('p2-prev');});
+    click('p2-next',()=>{if(offset<0){offset++;update(offset===0?'p2-prev':'p2-next');}});
+    change('p2-lift',e=>{lift=e.target.value;update('p2-lift');});
+    const form=(id,fn)=>$(id)?.addEventListener('submit',e=>{e.preventDefault();fn(new FormData(e.currentTarget));});
+    const done=(msg,focus)=>{update(focus);$('p2-announcement').textContent=msg;};
+    const valTime=(d,k)=>{const n=natural(d.get(k));return n!==null&&n<=36000?n:null;};
+    const readTimes=d=>stationNames.map((_,i)=>valTime(d,'t'+i));
+    form('p2-hx-config',d=>{
+      const division=d.get('division'),label=d.get('setup').trim();
+      if(!formats.includes(division)||!label)return;
+      // Preserve goal records in their own series as set-up changes.
+      const list=stored('goals'), prior=list.find(x=>x?.division===division&&x?.setup===label);
+      if(saveHx({division,setup:label,targets:prior?.targets??[],raceGoal:prior?.raceGoal??null}))done('Set-up saved.','p2-sub1');
+    });
+    form('p2-hx-target',d=>{
+      const next={division:mode(),setup:setup(),targets:readTimes(d),raceGoal:valTime(d,'goal')};
+      if(saveHx({...next,goals:stored('goals').filter(x=>x?.division!==mode()||x?.setup!==setup()).concat(next)}))done('Targets saved.','p2-sub1');
+    });
+    form('p2-hx-result',d=>{
+      const date=d.get('date'),times=readTimes(d);
+      if(!validDate(date)||date>today()||!times.some(Boolean)){ $('p2-announcement').textContent='Enter at least one completed station time and a valid date.';return; }
+      if(saveHx({benchmarks:stored('benchmarks').concat({date,times,division:mode(),setup:setup()})}))done('Benchmark saved.','p2-sub1');
+    });
+    form('p2-hx-race',d=>{
+      const date=d.get('date'),time=valTime(d,'time'),source=d.get('source');
+      if(!validDate(date)||date>today()||!time||!['Official','Simulation'].includes(source))return;
+      if(saveHx({races:stored('races').concat({date,time,source,division:mode()})}))done('Race result saved.','p2-sub2');
+    });
+    if(focus)$(focus)?.focus({preventScroll:true});
+  };
+  const legacyStats=renderStats;
+  renderStats=function(){
+    legacyStats();
+    const screen=$('screen');
+    const h=screen.querySelector('h1');
+    for(const title of screen.querySelectorAll('.card > h2'))if(title.textContent==='Weekly running distance')title.parentElement.remove();
+    if(h){
+      h.textContent='Progress';
+      h.insertAdjacentHTML('afterend','<div id="p2-module" aria-label="Performance charts"></div>');
+      update();
+    }
+  };
+})();
 
 render();if('serviceWorker'in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script></body></html>
