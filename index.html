@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101110"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="manifest.webmanifest"><title>FORM — HYROX performance</title><style>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101110"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="manifest.webmanifest"><title>form. — Athlete OS</title><style>
 :root{color-scheme:dark;--bg:#101410;--panel:#1b221c;--line:#343e34;--lime:#d1fa82;--muted:#a1afa0}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f5f7f1;font:15px system-ui,-apple-system,sans-serif}main{max-width:760px;margin:auto;padding:24px 16px 110px}header{display:flex;align-items:center;justify-content:space-between;margin-bottom:25px}header b{font-size:26px;letter-spacing:-2px;color:var(--lime)}small,.muted{color:var(--muted)}h1{font-size:34px;line-height:1.07;letter-spacing:-1.5px;margin:10px 0 20px}h2{font-size:19px;margin:0 0 14px}h3{font-size:15px;margin:0 0 8px}.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:17px;margin:12px 0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.grid .card{margin:0}.metric{font-size:27px;font-weight:750;letter-spacing:-1px;margin:7px 0}.eyebrow{color:var(--lime);font-size:11px;letter-spacing:1.4px;font-weight:700;text-transform:uppercase}.row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}.row:last-child{border:0}button,input,select,textarea{font:inherit}button{cursor:pointer;border:0;border-radius:10px;padding:12px;background:var(--lime);color:#142014;font-weight:700}button.secondary{background:#303a30;color:#eee}button.danger{background:#492a2a;color:#ffc5c5}button.full{width:100%;margin-top:10px}input,select,textarea{width:100%;min-width:0;background:#111811;color:#fff;border:1px solid #455145;border-radius:9px;padding:11px;margin:5px 0 12px;font-size:16px}label{display:block;color:var(--muted);font-size:12px}nav{position:fixed;bottom:0;left:0;right:0;background:#161c16f5;border-top:1px solid var(--line);display:flex;justify-content:center;padding:8px 4px max(10px,env(safe-area-inset-bottom));z-index:3}nav button{background:none;color:var(--muted);border-radius:8px;font-size:11px;flex:1;max-width:140px;padding:9px 3px}nav button.active{color:var(--lime);background:#273321}nav span{display:block;font-size:21px;margin-bottom:3px}.bar{height:7px;background:#354035;border-radius:8px;overflow:hidden;margin:10px 0}.bar i{display:block;height:100%;background:var(--lime)}.chip{color:var(--lime);background:#303d25;border-radius:20px;padding:4px 9px;font-size:11px}p{line-height:1.55;margin:8px 0}details summary{cursor:pointer;padding:8px 0;font-weight:650}.tabs{display:flex;gap:7px;flex-wrap:wrap}.tabs button{flex:1}.notice{border-left:3px solid var(--lime);padding-left:12px}.smallbtn{padding:7px 10px;font-size:12px}.chart{display:flex;align-items:flex-end;height:100px;gap:6px}.chart div{flex:1;background:var(--lime);border-radius:4px 4px 0 0;min-height:2px}a{color:var(--lime)}@media(min-width:650px){main{padding-top:36px}.grid{gap:14px}}
 
 /* FORM 1.1 — industrial interface; original palette retained */
@@ -109,8 +109,13 @@ nav{position:relative;inset:auto;min-width:0;padding:4px max(6px,env(safe-area-i
 
 .sl-back{margin-bottom:16px}.sl-readings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 8px;margin:14px 0 21px}.sl-readings div{padding-left:9px;border-left:1px solid var(--line);min-width:0}.sl-readings dt{color:var(--muted);font-size:12px}.sl-readings dd{margin:3px 0 0;font-size:clamp(19px,5.6vw,33px);font-weight:300;line-height:1.15;overflow-wrap:anywhere}.sl-stages{grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:9px}.sl-stages dd{font-size:clamp(16px,4.4vw,24px)}.sl-toggle,.sl-range{display:grid;gap:4px;align-items:center}.sl-toggle{grid-template-columns:repeat(4,minmax(0,1fr));margin:12px 0}.sl-toggle button{min-width:0;padding-inline:3px;font-size:clamp(12px,3.5vw,14px)}.sl-toggle button[aria-pressed=true]{color:#11160d;background:var(--lime);box-shadow:none}.sl-range{grid-template-columns:44px 1fr 44px;text-align:center;margin:12px 0 18px}.sl-range span{font-size:13px}.sl-chart{display:block;width:100%;max-width:600px;height:auto;overflow:visible}.sl-chart text{fill:var(--muted);font-size:8px}.sl-grid{stroke:var(--line);stroke-width:1}.sl-target{stroke:var(--ink);stroke-width:1.2;stroke-dasharray:3 3}.sl-bar{fill:var(--lime)}.sl-trace{stroke:var(--lime);stroke-width:1.5;fill:none}.sl-target-label{display:block;margin:2px 0 10px}.sl-average span{display:block;font-weight:300;letter-spacing:-.04em;font-size:clamp(25px,7vw,40px)}.sl-empty{color:var(--muted)}
 
-</style></head><body><main><header><b>form.</b><small>HYBRID PERFORMANCE / 2.0.1</small></header><section id="screen"></section></main><aside id="form-rest-dock" aria-label="Workout timer"></aside><nav id="nav" aria-label="Main navigation"></nav><script>
-const $=id=>document.getElementById(id), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const localDate=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`,today=()=>localDate(new Date()),start='2026-12-14';let data;try{data=JSON.parse(localStorage.getItem('form-v1'))}catch{};data=data&&Array.isArray(data.logs)&&Array.isArray(data.recovery)?data:{logs:[],recovery:[],profile:{race:'',division:'Unconfirmed',maxhr:'',vo2:'',target:47},edits:{}};data.edits??={};let page='Today',kind='Run',week=0,selectedDay=0,planOpen=new Map();const save=()=>{try{localStorage.setItem('form-v1',JSON.stringify(data));return true}catch(e){alert('Storage unavailable or full. Export a backup before closing.');return false}};const dateAt=n=>{let d=new Date(start+'T12:00:00');d.setDate(d.getDate()+n);return localDate(d)};const weekNow=()=>Math.max(0,Math.floor((Date.parse(today())-Date.parse(start))/604800000));week=Math.min(18,weekNow());const days=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];const volumes=[47,48,50,40,50,52,55,44,54,56,60,48,54,58,60,48,52,36,18];const intervals=['4 × 3 min','4 × 4 min','5 × 3 min','3 × 3 min','5 × 4 min','6 × 3 min','5 × 4 min','5K assessment'];const stationNames=['SkiErg','Sled push','Sled pull','Burpee broad jumps','RowErg','Farmers carry','Sandbag lunges','Wall balls'];const lifts=['Back squat','Front squat','Dumbbell bench press','Romanian deadlift','Conventional deadlift','Bench press','Weighted pull-ups','Chest-supported row','Seated calf raise','Standing calf raise','Bulgarian split squat','Push press','Pogo jumps','Pallof press'];
+</style>
+<link rel="stylesheet" href="dashboard3.css">
+<link rel="stylesheet" href="gym3.css">
+<link rel="stylesheet" href="intelligence3.css">
+<link rel="stylesheet" href="seasonfuel3.css">
+</head><body><main><header><b>form.</b><small>ATHLETE OS / 3.0</small></header><section id="screen"></section></main><aside id="form-rest-dock" aria-label="Workout timer"></aside><nav id="nav" aria-label="Main navigation"></nav><script>
+const $=id=>document.getElementById(id), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const localDate=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`,today=()=>localDate(new Date()),start='2026-12-14';let data;try{data=JSON.parse(localStorage.getItem('form-v1'))}catch{};data=data&&Array.isArray(data.logs)&&Array.isArray(data.recovery)?data:{logs:[],recovery:[],profile:{race:'',division:'Unconfirmed',maxhr:'',vo2:'',target:47},edits:{}};data.edits??={};let page='Today',kind='Run',week=0,selectedDay=0,planOpen=new Map();const save=()=>{try{localStorage.setItem(auth3DataKey(),JSON.stringify(data));return true}catch(e){alert('Storage unavailable or full. Export a backup before closing.');return false}};const dateAt=n=>{let d=new Date(start+'T12:00:00');d.setDate(d.getDate()+n);return localDate(d)};const weekNow=()=>Math.max(0,Math.floor((Date.parse(today())-Date.parse(start))/604800000));week=Math.min(18,weekNow());const days=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];const volumes=[47,48,50,40,50,52,55,44,54,56,60,48,54,58,60,48,52,36,18];const intervals=['4 × 3 min','4 × 4 min','5 × 3 min','3 × 3 min','5 × 4 min','6 × 3 min','5 × 4 min','5K assessment'];const stationNames=['SkiErg','Sled push','Sled pull','Burpee broad jumps','RowErg','Farmers carry','Sandbag lunges','Wall balls'];const lifts=['Back squat','Front squat','Dumbbell bench press','Romanian deadlift','Conventional deadlift','Bench press','Weighted pull-ups','Chest-supported row','Seated calf raise','Standing calf raise','Bulgarian split squat','Push press','Pogo jumps','Pallof press'];
 function plan(w){let total=w===0?Number(data.profile.target)||47:volumes[w]||40;let a=[6,8,8,10,0,5,10].map(x=>Math.round(x*total/47));a[6]+=total-a.reduce((s,x)=>s+x,0);let del=w%4===3||w>=17,sim=w%2===0&&w>0; // Sunday rotation below
 sim=w%4===2||w>=12&&w<17;let names=['Easy recovery','VO₂ max intervals','Easy aerobic','Aerobic endurance','Complete rest','Easy + strides',del?'Controlled aerobic / assessment':sim?'HYROX simulation':w%4===1?'VO₂ max or threshold':'Threshold endurance'];let pm=['Full Body A + easy SkiErg','Rest','Full Body B + wall balls','SkiErg + RowErg','Rest','Optional light station technique','Recovery'];let detail=['Conversational RPE 3–4; 5:30–6:10/km provisional. Monday AM optional.','10–15 min warm-up; '+(w<8?intervals[w]:'4 × 3–4 min')+' at controlled RPE 8–9; 2–3 min jog; cool down. Starting 8.3–8.5 mph if appropriate.','Easy RPE 3–4; no pace chasing.','Conversational effort. Ergs easy if Sunday is hard.','No prescribed training.','4–6 relaxed 15–20 s strides; skip extra station work before hard Sunday.',''+(sim?'4–6 × 1 km with rotating stations; count warm-up and cool-down in distance.':del?'Keep effort easy; optional single submax benchmark.':'Controlled threshold 3 × 1.5–2 km, or second VO₂ session only after recovery review.')];if(w===0){names[6]='HYROX assessment / controlled threshold';detail[6]='Choose one quality session: controlled 4 × 1 km compromised with selected stations OR threshold. Do not max-test all stations.'}return days.map((d,i)=>({...{d,date:dateAt(w*7+i),km:a[i],am:names[i],pm:pm[i],detail:detail[i]},...(data.edits[dateAt(w*7+i)]||{})}))}
 function weekLogs(w=weekNow()){return data.logs.filter(l=>l.date>=dateAt(w*7)&&l.date<=dateAt(w*7+6))}function runKm(ls){return ls.filter(l=>l.kind==='Run').reduce((s,l)=>s+Number(l.distance||0),0)}function fmt(n){return Number(n).toFixed(1).replace(/\.0$/,'')}function pace(k,m){if(!(k>0&&m>0))return '—';let s=Math.round(m*60/k);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')+'/km'}function latestRec(){return recs().at(-1)}function readiness(r){
@@ -131,7 +136,7 @@ function weekLogs(w=weekNow()){return data.logs.filter(l=>l.date>=dateAt(w*7)&&l
  if(sleep===null&&score===null&&n(r.fatigue)===null&&n(r.pain)===null&&(hrv===null||variation===null)&&(hr===null||rest===null))return ['Unassessed','Not enough recovery evidence. Keep the plan unchanged and use your warm-up and symptoms to decide.'];
  return ['Green','Train as planned if you feel well. This does not override symptoms or change your plan.'];
 }
-const card=(title,body)=>`<div class="card"><h2>${title}</h2>${body}</div>`,metric=(l,v,s='')=>`<div class="card"><small>${l}</small><div class="metric">${v}</div><small>${s}</small></div>`;function render(){let navs=[['Today','⌂'],['Plan','▦'],['Log','+'],['Stats','▥'],['Coach','◎']];$('nav').innerHTML=navs.map(([n,i])=>`<button class="${(page===n||page==='Sleep'&&n==='Today')?'active':''}" ${(page===n||page==='Sleep'&&n==='Today')?'aria-current="page"':''} onclick="go('${n}')"><span aria-hidden="true">${i}</span>${n==='Stats'?'Progress':n}</button>`).join('');if(page==='Today')v2Today();if(page==='Sleep')renderSleep();if(page==='Plan')renderPlan();if(page==='Log')renderLog();if(page==='Stats')renderStats();if(page==='Coach')renderCoach()}
+const card=(title,body)=>`<div class="card"><h2>${title}</h2>${body}</div>`,metric=(l,v,s='')=>`<div class="card"><small>${l}</small><div class="metric">${v}</div><small>${s}</small></div>`;function render(){let navs=[['Today','⌂'],['Plan','▦'],['Log','+'],['Stats','▥'],['Coach','◎']];$('nav').innerHTML=navs.map(([n,i])=>`<button class="${(page===n||(page==='Sleep'||page==='Fuel')&&n==='Today')?'active':''}" ${(page===n||(page==='Sleep'||page==='Fuel')&&n==='Today')?'aria-current="page"':''} onclick="${n==='Log'?"kind='Strength';":''}go('${n}')"><span aria-hidden="true">${i}</span>${n==='Stats'?'Progress':n==='Log'?'Train':n}</button>`).join('');if(page==='Today')v2Today();if(page==='Sleep')renderSleep();if(page==='Plan')renderPlan();if(page==='Log')renderLog();if(page==='Stats')renderStats();if(page==='Coach')renderCoach()}
 function go(p){page=p;render();document.querySelector("main").scrollTo(0,0)}function strengthTemplate(i,w){
  const alternating=w%2===1;
  const lift=(name,sets,reps,range=String(reps),rpe='',bodyweight=false)=>({name,sets,reps,range,rpe,bodyweight,detail:sets+' × '+range+(rpe?' / RPE '+rpe:'')});
@@ -245,9 +250,130 @@ renderStats=function(){originalStats();$('screen').insertAdjacentHTML('beforeend
 
 const cloudBase='https://uvikmzmddehniazzmxgc.supabase.co',cloudKey='sb_publishable_FuDH655zcI1zv-L3kLOwGQ_VAL-Hb4m';
 let cloudRecovery=[],cloudRuns=[],cloudWorkoutMessage='',cloudSession=null,cloudMessage='Sign in to read your private Garmin recovery history.',cloudBusy=false;
-function cloudPanel(){return `<details class="v201-garmin" id="v201-garmin" ontoggle="if(this.isConnected)v201ConnectionOpen=this.open" ${v201ConnectionOpen?'open':''}><summary>${cloudSession?'Garmin connection':'Connect Garmin'}</summary><div class="v201-garmin-controls"><small role="status">${esc(cloudMessage)}</small>${cloudSession?`<button class="full" onclick="cloudRead(true)" ${cloudBusy?'disabled':''}>Sync Garmin now</button><button class="secondary full" onclick="cloudRead(false)" ${cloudBusy?'disabled':''}>Refresh saved recovery</button><button class="secondary full" onclick="cloudLogout()">Sign out</button>`:`<form onsubmit="event.preventDefault();cloudLogin()"><label>Email<input id="cloudEmail" type="email" autocomplete="username" required></label><label>Password<input id="cloudPassword" type="password" autocomplete="current-password" required></label><button class="full" ${cloudBusy?'disabled':''}>Sign in & load recovery</button></form><a href="reset-password.html">Forgot password?</a>`}<p><small>Garmin recovery, synced runs and your session stay in memory. They are cleared on sign-out or reload and excluded from workout backups. Manual logs remain on this device.</small></p><details><summary>Import Garmin JSON</summary>${importPanel()}</details></div></details>`}
-async function cloudLogin(){if(cloudBusy)return;const email=$('cloudEmail').value,password=$('cloudPassword').value;$('cloudPassword').value='';cloudBusy=true;try{const res=await fetch(cloudBase+'/auth/v1/token?grant_type=password',{method:'POST',headers:{apikey:cloudKey,'Content-Type':'application/json'},body:JSON.stringify({email,password})});const j=await res.json();if(!res.ok||!j.access_token)throw Error('Sign-in failed. Check credentials.');cloudSession=j.access_token;cloudBusy=false;await cloudRead(false)}catch(e){cloudMessage=e.message;cloudBusy=false;render()}}
-function expireCloudSession(){cloudSession=null;cloudRecovery=[];cloudRuns=[];cloudWorkoutMessage='';cloudMessage='Session expired. Sign in again.'}
+function cloudPanel(){return `<details class="v201-garmin" id="v201-garmin" ontoggle="if(this.isConnected)v201ConnectionOpen=this.open" ${v201ConnectionOpen?'open':''}><summary>${cloudSession?'Garmin connection':'Connect Garmin'}</summary><div class="v201-garmin-controls"><small role="status">${esc(cloudMessage)}</small>${cloudSession?`<button class="full" onclick="cloudRead(true)" ${cloudBusy?'disabled':''}>Sync Garmin now</button><button class="secondary full" onclick="cloudRead(false)" ${cloudBusy?'disabled':''}>Refresh saved recovery</button><button class="secondary full" onclick="cloudLogout()">Sign out</button>`:`<form onsubmit="event.preventDefault();cloudLogin()"><label>Email<input id="cloudEmail" type="email" autocomplete="username" required></label><label>Password<input id="cloudPassword" type="password" autocomplete="current-password" required></label><button class="full" ${cloudBusy?'disabled':''}>Sign in & load recovery</button></form><a href="reset-password.html">Forgot password?</a>`}<p><small>Your session persists securely on this device until sign-out or revocation. Private synced Garmin records stay in memory and are excluded from workout backups. Your manual logs and active workout remain on this device, separated by account.</small></p><details><summary>Import Garmin JSON</summary>${importPanel()}</details></div></details>`}
+const auth3Key='form-v3:session',auth3OwnerKey='form-v3:legacy-owner';
+let auth3State=null,auth3Owner=null,auth3Version=0,auth3Refresh=null,auth3Timer=null,auth3Recovering=false;
+const auth3Get=k=>{try{return localStorage.getItem(k)}catch{return null}};
+const auth3Remove=k=>{try{localStorage.removeItem(k)}catch{}};
+const auth3Set=(k,v)=>{try{localStorage.setItem(k,v);return true}catch{return false}};
+const auth3ValidId=x=>typeof x==='string'&&/^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$/i.test(x);
+function auth3Parse(raw){
+ try{const x=JSON.parse(raw);return x&&typeof x.access==='string'&&typeof x.refresh==='string'&&auth3ValidId(x.uid)&&Number.isFinite(x.expires)&&x.expires>0?x:null}catch{return null}
+}
+function auth3DataKey(uid=auth3Owner){
+ const legacy=auth3Get(auth3OwnerKey);
+ return uid?'form-v3:data:'+uid:legacy?'form-v3:guest':'form-v1';
+}
+function auth3EmptyData(){return {logs:[],recovery:[],profile:{race:'',division:'Unconfirmed',maxhr:'',vo2:'',target:47},edits:{}}}
+function auth3LoadData(key){
+ try{const x=JSON.parse(auth3Get(key));if(x&&Array.isArray(x.logs)&&Array.isArray(x.recovery)){x.edits??={};x.profile??={};return x}}catch{}
+ return auth3EmptyData();
+}
+function auth3Switch(uid,{claim=false}={}){
+ if(uid===auth3Owner)return true;
+ const legacy=auth3Get(auth3OwnerKey);
+ if(uid&&claim&&!legacy){
+   const key=auth3DataKey(uid),raw=auth3Get('form-v1');
+   if(!auth3Get(key)&&!auth3Set(key,raw||JSON.stringify(data)))return false;
+   if(!auth3Set(auth3OwnerKey,uid))return false;
+ }
+ auth3Owner=uid;data=auth3LoadData(auth3DataKey(uid));
+ if(typeof restTimer!=='undefined'){clearInterval(restTimer);restTimer=null;resumeRest()}
+ return true;
+}
+function auth3FromResponse(j,expected){
+ const uid=j?.user?.id||expected;
+ const expires=Number(j?.expires_at)||Date.now()/1000+Number(j?.expires_in);
+ if(!auth3ValidId(uid)||expected&&uid!==expected||typeof j?.access_token!=='string'||typeof j?.refresh_token!=='string'||!Number.isFinite(expires)||expires<Date.now()/1000)throw Error('Invalid sign-in response. Please retry.');
+ return {uid,access:j.access_token,refresh:j.refresh_token,expires};
+}
+function auth3Apply(next){
+ auth3State=next;cloudSession=next.access;
+ const persisted=auth3Set(auth3Key,JSON.stringify(next));
+ auth3Schedule();
+ return persisted;
+}
+function auth3Schedule(delay){
+ clearTimeout(auth3Timer);
+ if(!auth3State)return;
+ const ms=delay??Math.max(1000,(auth3State.expires-Date.now()/1000-90)*1000);
+ auth3Timer=setTimeout(()=>{if(cloudBusy){auth3Schedule(1000);return}if(!navigator.onLine){auth3Schedule(30000);return}void auth3Ensure(false)},Math.min(2147483647,ms));
+}
+function auth3Clear(message,hide=true){
+ auth3Version++;clearTimeout(auth3Timer);auth3State=null;auth3Remove(auth3Key);
+ cloudSession=null;cloudRecovery=[];cloudRuns=[];cloudWorkoutMessage='';cloudMessage=message;cloudBusy=false;
+ if(hide)auth3Switch(null);
+ render();
+}
+async function auth3Ensure(force=false){
+ if(!auth3State)return false;
+ if(!force&&auth3State.expires-Date.now()/1000>90)return true;
+ if(auth3Refresh)return auth3Refresh;
+ const version=auth3Version;
+ const run=async()=>{
+  if(version!==auth3Version||!auth3State)return false;
+  // Other tabs may already have rotated the refresh token; prefer the newer stored session.
+  const stored=auth3Parse(auth3Get(auth3Key));
+  if(stored&&stored.uid===auth3State.uid&&stored.refresh!==auth3State.refresh){
+   auth3State=stored;cloudSession=stored.access;
+   if(stored.expires-Date.now()/1000>90){auth3Schedule();return true}
+  }
+  const prior=auth3State;
+  try{
+   const res=await fetch(cloudBase+'/auth/v1/token?grant_type=refresh_token',{method:'POST',headers:{apikey:cloudKey,'Content-Type':'application/json'},body:JSON.stringify({refresh_token:prior.refresh}),cache:'no-store'});
+   if(version!==auth3Version)return false;
+   if(res.status===400||res.status===401||res.status===403){
+    const newer=auth3Parse(auth3Get(auth3Key));
+    if(newer&&newer.uid===prior.uid&&newer.refresh!==prior.refresh&&newer.expires>Date.now()/1000){auth3State=newer;cloudSession=newer.access;auth3Schedule();return true}
+    auth3Clear('Your saved session has expired or been revoked. Sign in again. Your workouts are still saved.');return false;
+   }
+   if(!res.ok)throw Error('Session refresh temporarily unavailable.');
+   const next=auth3FromResponse(await res.json(),prior.uid);
+   if(version!==auth3Version)return false;
+   auth3Apply(next);
+   return true;
+  }catch(e){
+   if(version===auth3Version){cloudMessage='Could not refresh the session. Saved workouts remain available offline; try again when connected.';auth3Schedule(30000);render()}
+   return false;
+  }
+ };
+ auth3Refresh=(async()=>{try{return navigator.locks?.request?await navigator.locks.request('form-v3:refresh',run):await run()}finally{auth3Refresh=null}})();
+ return auth3Refresh;
+}
+async function cloudLogin(){
+ if(cloudBusy)return;const email=$('cloudEmail').value,password=$('cloudPassword').value;$('cloudPassword').value='';cloudBusy=true;
+ const version=++auth3Version;
+ try{
+  const res=await fetch(cloudBase+'/auth/v1/token?grant_type=password',{method:'POST',headers:{apikey:cloudKey,'Content-Type':'application/json'},body:JSON.stringify({email,password}),cache:'no-store'});
+  const j=await res.json();
+  if(version!==auth3Version)return;
+  if(!res.ok||!j.access_token)throw Error('Sign-in failed. Check credentials.');
+  const next=auth3FromResponse(j);
+  if(!auth3Switch(next.uid,{claim:true}))throw Error('Device storage unavailable. Existing data has not been moved.');
+  auth3Apply(next);cloudBusy=false;await cloudRead(false);
+ }catch(e){if(version===auth3Version){cloudMessage=e.message;cloudBusy=false;render()}}
+}
+function expireCloudSession(){
+ if(auth3Recovering){cloudMessage='Garmin records could not be authorized after refreshing. Sign out and sign back in if this persists.';return;}
+ auth3Recovering=true;
+ setTimeout(async()=>{
+  try{if(await auth3Ensure(true))await cloudRead(false)}finally{auth3Recovering=false}
+ },0)
+}
+function auth3Start(){
+ const prior=auth3Parse(auth3Get(auth3Key));
+ if(prior){
+  if(auth3Switch(prior.uid)){auth3State=prior;cloudSession=prior.access;cloudMessage='Restoring Garmin session…';auth3Schedule();void cloudRead(false)}
+ }else if(auth3Get(auth3OwnerKey)){data=auth3LoadData(auth3DataKey(null))}
+ window.addEventListener('online',()=>{if(auth3State&&!cloudBusy)void cloudRead(false)});
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden&&auth3State&&!cloudBusy)void auth3Ensure(false)});
+ window.addEventListener('storage',event=>{
+  if(event.key!==auth3Key)return;
+  const shared=auth3Parse(event.newValue);
+  if(!shared||auth3State&&shared.uid!==auth3State.uid){auth3Version++;clearTimeout(auth3Timer);auth3State=null;cloudSession=null;cloudRecovery=[];cloudRuns=[];cloudWorkoutMessage='';cloudBusy=false;cloudMessage='Session changed in another tab. Sign in again.';auth3Switch(null);render();return}
+  if(auth3State&&shared.uid===auth3State.uid){auth3State=shared;cloudSession=shared.access;auth3Schedule()}
+ });
+}
 function garminRow(row){
  const id=String(row?.garmin_id??'').trim(),d=Number(row?.distance_km),duration=Number(row?.duration_minutes);
  if(!id||id.length>128||!/^\d{4}-\d{2}-\d{2}$/.test(row?.date)||!Number.isFinite(d)||d<=0||!Number.isFinite(duration)||duration<=0)return null;
@@ -309,6 +435,7 @@ async function cloudReadRuns(session,headers){
 }
 async function cloudRead(sync){
  if(!cloudSession||cloudBusy)return;
+ if(!await auth3Ensure(false)||!cloudSession||cloudBusy)return;
  const session=cloudSession;cloudBusy=true;cloudMessage='Loading recovery…';render();
  const headers={apikey:cloudKey,Authorization:'Bearer '+session}; let syncNote='';
  try{
@@ -336,7 +463,7 @@ async function cloudRead(sync){
  }catch(e){if(cloudSession===session)cloudMessage=syncNote+e.message}
  finally{try{if(cloudSession===session)await cloudReadRuns(session,headers)}finally{cloudBusy=false;render()}}
 }
-async function cloudLogout(){const token=cloudSession;cloudSession=null;cloudRecovery=[];cloudRuns=[];cloudWorkoutMessage='';cloudMessage='Signed out. Synced Garmin data cleared from this view.';render();if(token)try{await fetch(cloudBase+'/auth/v1/logout?scope=local',{method:'POST',headers:{apikey:cloudKey,Authorization:'Bearer '+token}})}catch{}}
+async function cloudLogout(){const token=cloudSession;auth3Clear('Signed out. Synced Garmin data cleared from this view.');if(token)try{await fetch(cloudBase+'/auth/v1/logout?scope=local',{method:'POST',headers:{apikey:cloudKey,Authorization:'Bearer '+token},cache:'no-store'})}catch{}}
 
 
 const v2Weekdays=['M','T','W','T','F','S','S'];
@@ -591,28 +718,37 @@ render=function(){
   function radar(current,baseline,target){
     const W=360,C=180,R=103;
     const polar=(i,r)=>[C+Math.sin(i*Math.PI/4)*r,C-Math.cos(i*Math.PI/4)*r];
-    const ratios=(series)=>stationNames.map((_,i)=>positive(target[i])&&positive(series[i])?target[i]/series[i]:null);
-    const values=[['target',stationNames.map((_,i)=>positive(target[i])?1:null)],['baseline',ratios(baseline)],['current',ratios(current)]];
-    if(!values[0][1].some(v=>v!==null))return '<p class="muted">Set station targets to plot the radar. Only comparable, recorded station times are shown.</p>';
+    // Normalize against an explicit target or, when absent, the slower measured time.
+    // Missing measurements never generate points; labels and grid are always visible.
+    const reference=stationNames.map((_,i)=>positive(target[i])||Math.max(positive(current[i])||0,positive(baseline[i])||0)||null);
+    const ratios=series=>stationNames.map((_,i)=>positive(reference[i])&&positive(series[i])?reference[i]/series[i]:null);
+    const values=[['target',ratios(target)],['baseline',ratios(baseline)],['current',ratios(current)]];
     const peak=Math.max(1,...values.flatMap(([,x])=>x.map(v=>v??0)));
     const points=(r)=>axes.map((_,i)=>polar(i,r).join(',')).join(' ');
     const guides=[.25,.5,.75,1].map(v=>`<polygon points="${points(R*v)}" class="p2-grid" fill="none"/>`).join('');
     const spokes=axes.map((a,i)=>{const [x,y]=polar(i,R),[lx,ly]=polar(i,R+26);return `<path d="M${C} ${C}L${x} ${y}" class="p2-grid"/><text x="${lx}" y="${ly}" text-anchor="middle" dominant-baseline="central">${esc(a)}</text>`;}).join('');
     const marks=values.map(([k,vs])=>`<g class="p2-radar-${k}">${vs.map((v,i)=>{if(v===null)return '';const [x,y]=polar(i,R*v/peak),next=vs[(i+1)%8];const [nx,ny]=next===null?[0,0]:polar(i+1,R*next/peak);return (next===null?'':`<path d="M${x} ${y}L${nx} ${ny}" fill="none" stroke="currentColor"/>`)+`<circle cx="${x}" cy="${y}" r="3" fill="currentColor"/>`;}).join('')}</g>`).join('');
-    return `<div class="p2-radar"><svg class="p2-chart" viewBox="0 33 ${W} 294" role="img" aria-label="HYROX radar. Athlete times and targets are also listed in the station table.">${guides}${spokes}${marks}</svg><div class="p2-key"><span class="p2-radar-current">● Current</span><span class="p2-radar-baseline">● Baseline</span><span class="p2-radar-target">● Target</span></div><p class="muted p2-note">Farther out means faster relative to your target. Unrecorded stations are left blank.</p></div>`;
+    return `<div class="p2-radar"><svg class="p2-chart" viewBox="0 33 ${W} 294" role="img" aria-label="HYROX radar. Athlete times and targets are also listed in the station table.">${guides}${spokes}${marks}</svg><div class="p2-key"><span class="p2-radar-current">● Current</span><span class="p2-radar-baseline">● Baseline</span><span class="p2-radar-target">● Target</span></div><p class="muted p2-note">Farther out means faster relative to your station target or recorded baseline. Empty stations have no measured points.</p></div>`;
   }
   function table(current,baseline,target){
-    return `<table class="p2-table"><thead><tr><th scope="col">Station</th><th scope="col">Current</th><th scope="col">Baseline</th><th scope="col">Target</th></tr></thead><tbody>${stationNames.map((n,i)=>`<tr><th scope="row">${esc(n)}</th><td>${time(current[i])}</td><td>${time(baseline[i])}</td><td>${time(target[i])}</td></tr>`).join('')}</tbody></table>`;
+    return `<table class="p2-table"><thead><tr><th scope="col">Station</th><th scope="col">Before</th><th scope="col">Now</th><th scope="col">Change</th></tr></thead><tbody>${stationNames.map((n,i)=>`<tr><th scope="row">${esc(n)}</th><td>${time(baseline[i])}</td><td>${time(current[i])}</td><td>${benchmarkRecords().filter(x=>positive(x.times[i])).length>=2&&positive(baseline[i])&&positive(current[i])?(current[i]==baseline[i]?'0:00':gap(current[i]-baseline[i])):'—'}</td></tr>`).join('')}</tbody></table><small>Negative change is time saved; compare matching set-ups only.</small>`;
   }
   function inputs(times){return stationNames.map((n,i)=>`<label>${esc(n)} / sec<input name="t${i}" type="number" inputmode="numeric" step="1" min="1" max="36000" value="${esc(nonnegative(times?.[i])??'')}"></label>`).join('');}
   function raceHistory(){
     return stored('races').filter(x=>x&&x.division===mode()&&validDate(x.date)&&x.date<=today()&&positive(x.time)).sort((a,b)=>a.date.localeCompare(b.date)).reverse();
   }
+  const goalFor=()=>positive(settings().raceGoal)||(mode()==='Pro Solo'?3900:null);
+  function stationHistory(){
+    const rows=benchmarkRecords();
+    const old=data.logs.filter(x=>x.kind==='Station').slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+    return `<section class="p2-instrument"><h2>Station history</h2>${stationNames.map((n,i)=>{
+      const entries=rows.filter(x=>positive(x.times[i]));return `<details><summary>${esc(n)} · ${entries.length} recorded</summary>${entries.length?entries.slice().reverse().map(x=>`<div class="row"><span>${esc(x.date)}</span><b>${time(x.times[i])}</b></div>`).join(''):'<p class="muted">No comparable result yet.</p>'}</details>`;}).join('')}</section>${old.length?`<section class="p2-instrument"><details><summary>Earlier unclassified station logs · ${old.length}</summary><small>These logs have no verified matching division/set-up and are excluded from the radar.</small>${old.map(x=>`<div class="row"><span>${esc(x.date)} · ${esc(x.name)}</span><span>${positive(x.duration)?time(x.duration):'—'}</span></div>`).join('')}</details></section>`:''}`;
+  }
   function overview(){
     const rows=benchmarkRecords(), target=targets(), current=stationNames.map((_,i)=>rows.map(x=>x.times[i]).filter(positive).at(-1)), baseline=stationNames.map((_,i)=>rows.map(x=>x.times[i]).filter(positive)[0]);
-    const races=raceHistory(), goal=positive(settings().raceGoal), result=races.find(x=>x.source==='Official');
-    return `<section class="p2-instrument"><h2>Station radar</h2><p class="muted p2-note">${mode()?esc(mode())+(setup()?' · '+esc(setup()):''):'Set your division and set-up in Benchmarks.'}</p>${radar(current,baseline,target)}${table(current,baseline,target)}</section>
-      <section class="p2-instrument"><h2>Race target gap</h2>${goal&&result?`<p class="p2-kpi">${gap(result.time-goal)}</p><small>${time(result.time)} latest official · ${time(goal)} target · ${esc(result.date)}</small>`:`<p class="muted">${goal?'Log an official result in this division to calculate the gap.':'Set a race target in Benchmarks to calculate the gap.'}</p>`}</section>`;
+    const races=raceHistory(), goal=goalFor(), result=races.find(x=>x.source==='Official');
+    return `<section class="p2-instrument"><h2>Station radar</h2><p class="muted p2-note">${mode()?esc(mode())+(setup()?' · '+esc(setup()):''):'Set your division and set-up in Benchmarks.'}</p>${radar(current,baseline,target)}${table(current,baseline,target)}<button class="secondary full" type="button" id="p2-hx-log">Log benchmark</button></section>${stationHistory()}
+      <section class="p2-instrument"><h2>Race target gap</h2>${goal&&result?`<p class="p2-kpi">${gap(result.time-goal)}</p><small>${time(result.time)} latest official · ${time(goal)} target · ${esc(result.date)}</small>`:`<p class="muted">${goal?'Target '+time(goal)+' · Log an official result in this division to calculate the gap.':'Set a race target in Benchmarks to calculate the gap.'}</p>`}</section>`;
   }
   function benchmarkForm(){
     return `<section class="p2-instrument"><h2>Comparable set-up</h2>
@@ -622,14 +758,23 @@ render=function(){
       <p class="muted p2-note">Compare only the same station distances, loads, movement standards and set-up. Changing the label opens a separate series and preserves earlier benchmarks.</p>
       <button type="submit" class="secondary">Save set-up</button>
     </form></section>
-    ${mode()&&setup()?`<section class="p2-instrument"><h2>Targets</h2><form id="p2-hx-target"><label>Full race target / total seconds<input name="goal" type="number" inputmode="numeric" min="1" max="36000" value="${esc(positive(settings().raceGoal)??'')}"></label><details><summary>Station target times</summary><div class="p2-fields">${inputs(targets())}</div></details><button type="submit" class="secondary">Save targets</button></form></section>
+    ${mode()&&setup()?`<section class="p2-instrument"><h2>Targets</h2><form id="p2-hx-target"><label>Full race target / total seconds<input name="goal" type="number" inputmode="numeric" min="1" max="36000" value="${esc(goalFor()??'')}"></label><details><summary>Station target times</summary><div class="p2-fields">${inputs(targets())}</div></details><button type="submit" class="secondary">Save targets</button></form></section>
     <section class="p2-instrument"><h2>Record station benchmark</h2><form id="p2-hx-result"><label>Date<input name="date" type="date" value="${today()}" max="${today()}" required></label><div class="p2-fields">${inputs()}</div><p class="muted p2-note">Enter time only for stations completed to the saved set-up.</p><button type="submit">Save benchmark</button></form></section>`:''}`;
+  }
+  const splitRows=()=>stored('splitRecords').filter(x=>x.division===mode()&&x.setup===setup()&&validDate(x.date)&&x.date<=today()&&Array.isArray(x.runTimes)).sort((a,b)=>b.date.localeCompare(a.date));
+  const splitInputs=()=>Array.from({length:8},(_,i)=>`<label>Run ${i+1} / sec<input name="r${i}" type="number" min="1" max="36000" inputmode="numeric"></label>`).join('');
+  function detailedSplits(){
+    const rows=splitRows();
+    return `<section class="p2-instrument"><h2>Running splits and transitions</h2><small>Manually timed, matched division/set-up. Only complete 1 km splits are comparable.</small>
+    ${rows.map(x=>{const rs=x.runTimes.filter(v=>positive(v)),avg=rs.length?rs.reduce((a,b)=>a+Number(b),0)/rs.length:null;return `<details><summary>${esc(x.date)} · ${esc(x.source)} · ${rs.length}/8 splits</summary><div class="row"><span>Average recorded 1 km</span><b>${time(avg)}</b></div>${x.runTimes.map((v,i)=>positive(v)?`<div class="row"><span>Run ${i+1}</span><span>${time(v)}</span></div>`:'').join('')}<div class="row"><span>Transition total</span><span>${x.transition===0?'0:00':time(x.transition)}</span></div><div class="row"><span>Fresh reference 1 km</span><span>${time(x.fresh)}</span></div><p class="muted">${avg!==null&&positive(x.fresh)?'Average difference vs entered fresh reference: '+gap(Math.round(avg-x.fresh)):'Enter a comparable fresh 1 km reference to assess compromised running.'}</p></details>`;}).join('')||'<p class="muted">No run or transition splits recorded for this set-up.</p>'}
+    ${mode()&&setup()?`<form id="p2-hx-splits"><label>Date<input type="date" name="date" required value="${today()}" max="${today()}"></label><label>Type<select name="source"><option>Official</option><option>Training simulation</option></select></label><details><summary>Enter recorded run splits</summary><div class="p2-fields">${splitInputs()}</div></details><label>Transition total / sec<input name="transition" type="number" min="0" max="36000" inputmode="numeric"></label><label>Comparable fresh 1 km / sec (optional)<input name="fresh" type="number" min="1" max="36000" inputmode="numeric"></label><button type="submit">Save splits</button></form>`:'<p class="muted">Select division and set-up in Benchmarks to record splits.</p>'}</section>
+    <section class="p2-instrument"><h2>Race scenario</h2><p class="muted">Hypothetical times only; this does not create an actual result or predict fitness.</p><form id="p2-hx-scenario"><label>Division<select name="division">${formats.map(n=>`<option ${n===mode()?'selected':''}>${esc(n)}</option>`).join('')}</select></label><label>Average 1 km / seconds<input name="pace" type="number" min="1" max="36000" required inputmode="numeric"></label><div class="p2-fields">${inputs()}</div><label>Total transitions / sec<input name="transition" type="number" min="0" max="36000" required inputmode="numeric"></label><button type="submit" class="secondary">Calculate scenario</button><p role="status" id="p2-hx-scenario-output"></p></form></section>`;
   }
   function splits(){
     const rows=benchmarkRecords(), target=targets();
     return `<section class="p2-instrument"><h2>Station target gaps</h2>${stationNames.map((n,i)=>{const x=rows.map(r=>r.times[i]).filter(positive).at(-1);return `<div class="row"><span>${esc(n)}</span><small>${positive(x)&&positive(target[i])?gap(x-target[i]):'—'}</small></div>`;}).join('')}</section>
     <section class="p2-instrument"><h2>Race results</h2>${raceHistory().map(x=>`<div class="row"><span>${esc(x.date)} · ${esc(x.source)}</span><span>${time(x.time)}</span></div>`).join('')||'<p class="muted">No saved results in this division.</p>'}
-    ${mode()?`<form id="p2-hx-race"><label>Date<input name="date" type="date" value="${today()}" max="${today()}" required></label><label>Type<select name="source"><option>Official</option><option>Simulation</option></select></label><label>Total seconds<input name="time" type="number" inputmode="numeric" min="1" max="36000" required></label><button type="submit">Save race result</button></form>`:'<p class="muted">Choose your division in Benchmarks first.</p>'}</section>`;
+    ${mode()?`<form id="p2-hx-race"><label>Date<input name="date" type="date" value="${today()}" max="${today()}" required></label><label>Type<select name="source"><option>Official</option><option>Simulation</option></select></label><label>Total seconds<input name="time" type="number" inputmode="numeric" min="1" max="36000" required></label><button type="submit">Save race result</button></form>`:'<p class="muted">Choose your division in Benchmarks first.</p>'}</section>${detailedSplits()}`;
   }
   const views=['Progress','HYROX'], subviews=['Overview','Benchmarks','Splits'], periods=['Week','Month','Year'];
   const update=(focus)=>{
@@ -639,6 +784,7 @@ render=function(){
     views.forEach((n,i)=>click('p2-view'+i,()=>{view=n;update('p2-view'+i);}));
     subviews.forEach((n,i)=>click('p2-sub'+i,()=>{subview=n;update('p2-sub'+i);}));
     periods.forEach((n,i)=>click('p2-period'+i,()=>{period=n;offset=0;update('p2-period'+i);}));
+    click('p2-hx-log',()=>{subview='Benchmarks';update('p2-sub1');});
     click('p2-prev',()=>{offset--;update('p2-prev');});
     click('p2-next',()=>{if(offset<0){offset++;update(offset===0?'p2-prev':'p2-next');}});
     change('p2-lift',e=>{lift=e.target.value;update('p2-lift');});
@@ -651,7 +797,7 @@ render=function(){
       if(!formats.includes(division)||!label)return;
       // Preserve goal records in their own series as set-up changes.
       const list=stored('goals'), prior=list.find(x=>x?.division===division&&x?.setup===label);
-      if(saveHx({division,setup:label,targets:prior?.targets??[],raceGoal:prior?.raceGoal??null}))done('Set-up saved.','p2-sub1');
+      if(saveHx({division,setup:label,targets:prior?.targets??[],raceGoal:prior?.raceGoal??(division==='Pro Solo'?3900:null)}))done('Set-up saved.','p2-sub1');
     });
     form('p2-hx-target',d=>{
       const next={division:mode(),setup:setup(),targets:readTimes(d),raceGoal:valTime(d,'goal')};
@@ -660,7 +806,23 @@ render=function(){
     form('p2-hx-result',d=>{
       const date=d.get('date'),times=readTimes(d);
       if(!validDate(date)||date>today()||!times.some(Boolean)){ $('p2-announcement').textContent='Enter at least one completed station time and a valid date.';return; }
-      if(saveHx({benchmarks:stored('benchmarks').concat({date,times,division:mode(),setup:setup()})}))done('Benchmark saved.','p2-sub1');
+      const entry={date,times,division:mode(),setup:setup()};
+      if(stored('benchmarks').some(x=>x?.date===date&&x.division===mode()&&x.setup===setup()&&JSON.stringify(x.times)===JSON.stringify(times))){$('p2-announcement').textContent='This benchmark is already saved.';return;}
+      if(saveHx({benchmarks:stored('benchmarks').concat(entry)}))done('Benchmark saved.','p2-sub1');
+    });
+    const zeroTime=d=>{const v=String(d.get('transition')??'').trim();return v!==''&&Number.isSafeInteger(+v)&&+v>=0&&+v<=36000?+v:null};
+    form('p2-hx-splits',d=>{
+      const date=d.get('date'),source=d.get('source'),runTimes=Array.from({length:8},(_,i)=>valTime(d,'r'+i)),transition=zeroTime(d),fresh=valTime(d,'fresh');
+      if(!mode()||!setup()||!validDate(date)||date>today()||(!runTimes.some(Boolean)&&transition===null)||!['Official','Training simulation'].includes(source)){$('p2-announcement').textContent='Enter at least one recorded split or transition and valid date.';return;}
+      const entry={date,source,runTimes,transition,fresh,division:mode(),setup:setup()};
+      if(stored('splitRecords').some(x=>JSON.stringify(x)===JSON.stringify(entry))){$('p2-announcement').textContent='This split record is already saved.';return;}
+      if(saveHx({splitRecords:stored('splitRecords').concat(entry)}))done('Recorded splits saved.','p2-sub2');
+    });
+    form('p2-hx-scenario',d=>{
+      const ts=readTimes(d), pace=valTime(d,'pace'),transition=zeroTime(d),division=d.get('division'),out=$('p2-hx-scenario-output');
+      if(!pace||ts.some(v=>!v)||transition===null||!formats.includes(division)){out.textContent='Enter all eight station times, average run pace and transitions.';return;}
+      const total=8*pace+ts.reduce((a,b)=>a+b,0)+transition,goal=division===mode()?goalFor():division==='Pro Solo'?3900:null;
+      out.textContent=division+' scenario: '+time(total)+(goal?' · '+gap(total-goal)+' versus '+time(goal)+' goal':'');
     });
     form('p2-hx-race',d=>{
       const date=d.get('date'),time=valTime(d,'time'),source=d.get('source');
@@ -674,7 +836,7 @@ render=function(){
     legacyStats();
     const screen=$('screen');
     const h=screen.querySelector('h1');
-    for(const title of screen.querySelectorAll('.card > h2'))if(title.textContent==='Weekly running distance')title.parentElement.remove();
+    for(const title of screen.querySelectorAll('.card > h2'))if(['Weekly running distance','Race / split calculator'].includes(title.textContent))title.parentElement.remove();
     if(h){
       h.textContent='Progress';
       h.insertAdjacentHTML('afterend','<div id="p2-module" aria-label="Performance charts"></div>');
@@ -786,5 +948,10 @@ function renderSleep(){
  ${sleepChart(bins,records)}<p class="muted"><small>${sleepPeriod==='Quarter'?'Seven-day averages within this quarter. ':sleepPeriod==='Year'?'Calendar-month averages. ':'One value per date. '}Missing records are left blank.</small></p></section>`;
 }
 
-render();if('serviceWorker'in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
-</script></body></html>
+auth3Start();render();if('serviceWorker'in navigator&&window.isSecureContext)navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script>
+<script src="gym3.js"></script>
+<script src="intelligence3.js"></script>
+<script src="seasonfuel3.js"></script>
+<script src="dashboard3.js"></script>
+<script>render();</script></body></html>
