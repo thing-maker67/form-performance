@@ -111,7 +111,7 @@ renderStats=function(){
  original();
  const host=document.createElement('section');host.id='i3-module';
  const p2=document.getElementById('p2-module');
- if(p2){p2.after(host); const sync=()=>{host.hidden=!!p2.querySelector('[id="p2-view1"][aria-pressed="true"]');};new MutationObserver(sync).observe(p2,{childList:true,subtree:true});sync();}
+ if(p2){p2.after(host); const sync=()=>{host.hidden=!p2.querySelector('[id="p2-view0"][aria-pressed="true"]');};new MutationObserver(sync).observe(p2,{childList:true,subtree:true});sync();}
  else document.getElementById('screen').append(host);
  update();
 };

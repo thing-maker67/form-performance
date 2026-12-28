@@ -21,6 +21,7 @@
     const plannedDue=plannedDates.size;
     return {now,dates,first,last,w,bound,p,runs,logs,distance,target,activeDates,daysRecorded,plannedDue,scheduled};
   }
+  window.formWeek=weekInfo;
   function weekTrack(i){
     const values=i.dates.map(d=>runKm(i.runs.filter(r=>r.date===d.date))),max=Math.max(1,...values);
     return '<div class="v3-days">'+i.dates.map((d,j)=>'<div title="'+h(d.full+': '+fmt(values[j])+' km')+'" class="'+(d.date===i.now?'is-today':'')+'"><div class="v3-daytrack"><i style="height:'+100*values[j]/max+'%"></i></div><small>'+d.label+'</small><b>'+ (values[j]>0?fmt(values[j]):'·')+'</b></div>').join('')+'</div>';
